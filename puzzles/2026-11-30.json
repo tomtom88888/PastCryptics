@@ -1,0 +1,138 @@
+{
+  "puzzleId": "45282a13-2540-4fe6-9443-15a8a40c9c21",
+  "letterRevealOrder": [
+    0,
+    2,
+    1,
+    3
+  ],
+  "hint": null,
+  "clue": [
+    {
+      "text": "Candle",
+      "type": null
+    },
+    {
+      "text": "burnt",
+      "type": null
+    },
+    {
+      "text": "at",
+      "type": null
+    },
+    {
+      "text": "both",
+      "type": null
+    },
+    {
+      "text": "ends",
+      "type": null
+    },
+    {
+      "text": "-",
+      "type": null
+    },
+    {
+      "text": "worked",
+      "type": null
+    },
+    {
+      "text": "into",
+      "type": null
+    },
+    {
+      "text": "the",
+      "type": null
+    },
+    {
+      "text": "ground",
+      "type": null
+    }
+  ],
+  "answer": "LAND",
+  "puzzlePieces": {
+    "0": {
+      "answer": "L",
+      "isRevealed": false,
+      "input": ""
+    },
+    "1": {
+      "answer": "A",
+      "isRevealed": false,
+      "input": ""
+    },
+    "2": {
+      "answer": "N",
+      "isRevealed": false,
+      "input": ""
+    },
+    "3": {
+      "answer": "D",
+      "isRevealed": false,
+      "input": ""
+    }
+  },
+  "config": [
+    4
+  ],
+  "par": 2,
+  "explainerVideo": "https://youtu.be/jGVVMJIVvPU",
+  "extraExplainerVideos": [
+    {
+      "videoUrl": "https://youtu.be/aD-dJoD15P4",
+      "thumbnail": "https://i.ytimg.com/vi/aD-dJoD15P4/maxresdefault.jpg"
+    }
+  ],
+  "date": "2026-11-30",
+  "thumbnail": "https://i.ytimg.com/vi/jGVVMJIVvPU/maxresdefault.jpg",
+  "setterName": "Member: jojo!",
+  "hints": [
+    {
+      "text": "This clue's indicators are 'burnt at both ends' and 'worked into'. One is an anagram indicator telling us to reshape some neighbouring fodder, rearranging its letters into a new order. The other is a deletion indicator telling us that a neighbouring word will lose its outer letters.",
+      "type": "indicators",
+      "colour": "pink",
+      "highlighting": [
+        [
+          7,
+          25
+        ],
+        [
+          28,
+          39
+        ]
+      ]
+    },
+    {
+      "text": "This clue's fodder is 'Candle'. We'll use these letters (or some of them) to construct our answer, as guided by the clue's indicator(s).",
+      "type": "fodder",
+      "colour": "yellow",
+      "highlighting": [
+        [
+          0,
+          6
+        ]
+      ]
+    },
+    {
+      "text": "Our definition here is 'the ground', and our answer will be another word for that.",
+      "type": "definition",
+      "colour": "blue",
+      "highlighting": [
+        [
+          40,
+          50
+        ]
+      ]
+    }
+  ],
+  "parDetails": {
+    "averagePar": 1,
+    "solveCount": 5482,
+    "anonSolverCount": 2320,
+    "medianSolveTimeSeconds": null,
+    "solveTimeP33Seconds": null,
+    "solveTimeP67Seconds": null,
+    "solveTimeBands": null
+  },
+  "hasBonus": false
+}
