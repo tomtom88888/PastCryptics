@@ -1,0 +1,176 @@
+{
+  "puzzleId": "1a4ec79b-fb98-4ccf-bd9e-5db804eec9e5",
+  "letterRevealOrder": [
+    3,
+    1,
+    7,
+    5,
+    8,
+    0,
+    6,
+    2,
+    4
+  ],
+  "hint": null,
+  "clue": [
+    {
+      "text": "Baggage",
+      "type": null
+    },
+    {
+      "text": "handler",
+      "type": null
+    },
+    {
+      "text": "from",
+      "type": null
+    },
+    {
+      "text": "airport",
+      "type": null
+    },
+    {
+      "text": "terminal",
+      "type": null
+    },
+    {
+      "text": "heist",
+      "type": null
+    },
+    {
+      "text": "stealing",
+      "type": null
+    },
+    {
+      "text": "notorious,",
+      "type": null
+    },
+    {
+      "text": "big",
+      "type": null
+    },
+    {
+      "text": "artwork?",
+      "type": null
+    }
+  ],
+  "answer": "THERAPIST",
+  "puzzlePieces": {
+    "0": {
+      "answer": "T",
+      "isRevealed": false,
+      "input": ""
+    },
+    "1": {
+      "answer": "H",
+      "isRevealed": false,
+      "input": ""
+    },
+    "2": {
+      "answer": "E",
+      "isRevealed": false,
+      "input": ""
+    },
+    "3": {
+      "answer": "R",
+      "isRevealed": false,
+      "input": ""
+    },
+    "4": {
+      "answer": "A",
+      "isRevealed": false,
+      "input": ""
+    },
+    "5": {
+      "answer": "P",
+      "isRevealed": false,
+      "input": ""
+    },
+    "6": {
+      "answer": "I",
+      "isRevealed": false,
+      "input": ""
+    },
+    "7": {
+      "answer": "S",
+      "isRevealed": false,
+      "input": ""
+    },
+    "8": {
+      "answer": "T",
+      "isRevealed": false,
+      "input": ""
+    }
+  },
+  "config": [
+    9
+  ],
+  "par": 3,
+  "explainerVideo": "https://youtu.be/Vb9Zk3PblvY",
+  "extraExplainerVideos": [
+    {
+      "videoUrl": "https://youtu.be/d7xrH0eKK9Q",
+      "thumbnail": "https://i.ytimg.com/vi/d7xrH0eKK9Q/maxresdefault.jpg"
+    }
+  ],
+  "date": "2026-12-01",
+  "thumbnail": "https://i.ytimg.com/vi/Vb9Zk3PblvY/maxresdefault.jpg",
+  "setterName": "Member: Q-Tip with Liam",
+  "hints": [
+    {
+      "text": "This clue's indicators are 'terminal' and 'stealing'. One of these is a selection indicator, pointing to an important letter in a neighbouring word. The other is a containing indicator – some fodder will be snatched by other fodder, and held within.",
+      "type": "indicators",
+      "colour": "pink",
+      "highlighting": [
+        [
+          29,
+          37
+        ],
+        [
+          44,
+          52
+        ]
+      ]
+    },
+    {
+      "text": "This clue's fodder is 'airport', 'heist' and 'notorious, big artwork?'. We'll need to find a playful substitute for one of these and use it with the letters of the others (or some of them) to construct our answer, as guided by the clue's indicator(s). The question mark signals some lateral thinking is required for that substitute.",
+      "type": "fodder",
+      "colour": "yellow",
+      "highlighting": [
+        [
+          21,
+          28
+        ],
+        [
+          38,
+          43
+        ],
+        [
+          53,
+          76
+        ]
+      ]
+    },
+    {
+      "text": "Our definition here is 'Baggage handler', and our answer will fit this description.",
+      "type": "definition",
+      "colour": "blue",
+      "highlighting": [
+        [
+          0,
+          15
+        ]
+      ]
+    }
+  ],
+  "parDetails": {
+    "averagePar": 4,
+    "solveCount": 10492,
+    "anonSolverCount": 7050,
+    "medianSolveTimeSeconds": null,
+    "solveTimeP33Seconds": null,
+    "solveTimeP67Seconds": null,
+    "solveTimeBands": null
+  },
+  "hasBonus": false
+}
