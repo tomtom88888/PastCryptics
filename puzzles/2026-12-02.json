@@ -1,0 +1,132 @@
+{
+  "puzzleId": "e7896b72-af83-4b86-b12c-8e81e64e039e",
+  "letterRevealOrder": [
+    0,
+    4,
+    2,
+    1,
+    3
+  ],
+  "hint": null,
+  "clue": [
+    {
+      "text": "Old",
+      "type": null
+    },
+    {
+      "text": "wrestler,",
+      "type": null
+    },
+    {
+      "text": "needing",
+      "type": null
+    },
+    {
+      "text": "eyeglasses,",
+      "type": null
+    },
+    {
+      "text": "reluctantly",
+      "type": null
+    },
+    {
+      "text": "faces",
+      "type": null
+    },
+    {
+      "text": "titleholder",
+      "type": null
+    }
+  ],
+  "answer": "OWNER",
+  "puzzlePieces": {
+    "0": {
+      "answer": "O",
+      "isRevealed": false,
+      "input": ""
+    },
+    "1": {
+      "answer": "W",
+      "isRevealed": false,
+      "input": ""
+    },
+    "2": {
+      "answer": "N",
+      "isRevealed": false,
+      "input": ""
+    },
+    "3": {
+      "answer": "E",
+      "isRevealed": false,
+      "input": ""
+    },
+    "4": {
+      "answer": "R",
+      "isRevealed": false,
+      "input": ""
+    }
+  },
+  "config": [
+    5
+  ],
+  "par": 2,
+  "explainerVideo": "https://youtu.be/yqUbpSwOOQ0",
+  "extraExplainerVideos": [
+    {
+      "videoUrl": "https://youtu.be/XibpDSp8ZfA",
+      "thumbnail": "https://i.ytimg.com/vi/XibpDSp8ZfA/maxresdefault.jpg"
+    },
+    {
+      "videoUrl": "https://youtu.be/RITBnxPW1lY",
+      "thumbnail": "https://i.ytimg.com/vi/RITBnxPW1lY/maxresdefault.jpg"
+    }
+  ],
+  "date": "2026-12-02",
+  "thumbnail": "https://i.ytimg.com/vi/yqUbpSwOOQ0/maxresdefault.jpg",
+  "setterName": "Liam Runnalls",
+  "hints": [
+    {
+      "text": "This clue's indicator is 'faces' and it's a selection indicator, pointing to important letters in neighbouring fodder.",
+      "type": "indicators",
+      "colour": "pink",
+      "highlighting": [
+        [
+          46,
+          51
+        ]
+      ]
+    },
+    {
+      "text": "This clue's fodder is 'Old wrestler, needing eyeglasses, reluctantly'. We'll use these letters (or some of them) to construct our answer, as guided by the clue's indicator(s).",
+      "type": "fodder",
+      "colour": "yellow",
+      "highlighting": [
+        [
+          0,
+          45
+        ]
+      ]
+    },
+    {
+      "text": "Our definition here is 'titleholder', and our answer will be another word for that.",
+      "type": "definition",
+      "colour": "blue",
+      "highlighting": [
+        [
+          52,
+          63
+        ]
+      ]
+    }
+  ],
+  "parDetails": {
+    "averagePar": 1,
+    "solveCount": 13047,
+    "anonSolverCount": 9347,
+    "medianSolveTimeSeconds": null,
+    "solveTimeP33Seconds": null,
+    "solveTimeP67Seconds": null,
+    "solveTimeBands": null
+  },
+  "hasBonus": true
+}
