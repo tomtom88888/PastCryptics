@@ -1,0 +1,182 @@
+{
+  "puzzleId": "36467491-a061-4178-8191-ebd15097f5ba",
+  "letterRevealOrder": [
+    0,
+    8,
+    4,
+    6,
+    2,
+    10,
+    1,
+    7,
+    3,
+    5,
+    9,
+    11
+  ],
+  "hint": null,
+  "clue": [
+    {
+      "text": "Unexpectedly,",
+      "type": null
+    },
+    {
+      "text": "there's",
+      "type": null
+    },
+    {
+      "text": "only",
+      "type": null
+    },
+    {
+      "text": "the",
+      "type": null
+    },
+    {
+      "text": "red,",
+      "type": null
+    },
+    {
+      "text": "orange,",
+      "type": null
+    },
+    {
+      "text": "yellow,",
+      "type": null
+    },
+    {
+      "text": "green,",
+      "type": null
+    },
+    {
+      "text": "indigo",
+      "type": null
+    },
+    {
+      "text": "and",
+      "type": null
+    },
+    {
+      "text": "violet",
+      "type": null
+    },
+    {
+      "text": "left?",
+      "type": null
+    }
+  ],
+  "answer": "OUT OF THE BLUE",
+  "puzzlePieces": {
+    "0": {
+      "answer": "O",
+      "isRevealed": false,
+      "input": ""
+    },
+    "1": {
+      "answer": "U",
+      "isRevealed": false,
+      "input": ""
+    },
+    "2": {
+      "answer": "T",
+      "isRevealed": false,
+      "input": ""
+    },
+    "3": {
+      "answer": "O",
+      "isRevealed": false,
+      "input": ""
+    },
+    "4": {
+      "answer": "F",
+      "isRevealed": false,
+      "input": ""
+    },
+    "5": {
+      "answer": "T",
+      "isRevealed": false,
+      "input": ""
+    },
+    "6": {
+      "answer": "H",
+      "isRevealed": false,
+      "input": ""
+    },
+    "7": {
+      "answer": "E",
+      "isRevealed": false,
+      "input": ""
+    },
+    "8": {
+      "answer": "B",
+      "isRevealed": false,
+      "input": ""
+    },
+    "9": {
+      "answer": "L",
+      "isRevealed": false,
+      "input": ""
+    },
+    "10": {
+      "answer": "U",
+      "isRevealed": false,
+      "input": ""
+    },
+    "11": {
+      "answer": "E",
+      "isRevealed": false,
+      "input": ""
+    }
+  },
+  "config": [
+    3,
+    2,
+    3,
+    4
+  ],
+  "par": 4,
+  "explainerVideo": "https://youtu.be/uXOo9aIZsdo",
+  "extraExplainerVideos": [
+    {
+      "videoUrl": "https://youtu.be/HJImi1bc5O0",
+      "thumbnail": "https://i.ytimg.com/vi/HJImi1bc5O0/maxresdefault.jpg"
+    }
+  ],
+  "date": "2026-12-03",
+  "thumbnail": "https://i.ytimg.com/vi/uXOo9aIZsdo/maxresdefault.jpg",
+  "setterName": "Liam Runnalls",
+  "hints": [
+    {
+      "text": "This clue is a double definition – two definitions to the same answer and no wordplay. Our first definition here is 'Unexpectedly', and our answer will be another term for that, while also matching our other definition.",
+      "type": "definition 1",
+      "colour": "blue",
+      "highlighting": [
+        [
+          0,
+          12
+        ]
+      ]
+    },
+    {
+      "text": "This clue is a double definition – two definitions to the same answer and no wordplay. Our second definition here is 'there's only the red, orange, yellow, green, indigo and violet left?', and our answer will be another way of saying that, while also matching our other definition.",
+      "type": "definition 2",
+      "colour": "blue",
+      "highlighting": [
+        [
+          14,
+          82
+        ]
+      ]
+    }
+  ],
+  "parDetails": {
+    "averagePar": 2,
+    "solveCount": 26363,
+    "anonSolverCount": 22533,
+    "medianSolveTimeSeconds": null,
+    "solveTimeP33Seconds": null,
+    "solveTimeP67Seconds": null,
+    "solveTimeBands": null
+  },
+  "hasBonus": false
+}
