@@ -139,7 +139,8 @@
   "extraExplainerVideos": [
     {
       "videoUrl": "https://youtu.be/HJImi1bc5O0",
-      "thumbnail": "https://i.ytimg.com/vi/HJImi1bc5O0/maxresdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/HJImi1bc5O0/maxresdefault.jpg",
+      "creator": null
     }
   ],
   "date": "2026-12-03",
@@ -171,8 +172,8 @@
   ],
   "parDetails": {
     "averagePar": 2,
-    "solveCount": 26363,
-    "anonSolverCount": 22533,
+    "solveCount": 89377,
+    "anonSolverCount": 71766,
     "medianSolveTimeSeconds": null,
     "solveTimeP33Seconds": null,
     "solveTimeP67Seconds": null,

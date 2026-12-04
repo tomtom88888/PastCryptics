@@ -1,0 +1,162 @@
+{
+  "puzzleId": "336f6b31-36aa-4a02-84a7-18faa8ea386f",
+  "letterRevealOrder": [
+    2,
+    6,
+    0,
+    4,
+    1,
+    5,
+    3
+  ],
+  "hint": null,
+  "clue": [
+    {
+      "text": "Unflustered",
+      "type": null
+    },
+    {
+      "text": "nurses",
+      "type": null
+    },
+    {
+      "text": "rearranged",
+      "type": null
+    },
+    {
+      "text": "ICU",
+      "type": null
+    },
+    {
+      "text": "for",
+      "type": null
+    },
+    {
+      "text": "20",
+      "type": null
+    },
+    {
+      "text": "on",
+      "type": null
+    },
+    {
+      "text": "the",
+      "type": null
+    },
+    {
+      "text": "table?",
+      "type": null
+    }
+  ],
+  "answer": "CALCIUM",
+  "puzzlePieces": {
+    "0": {
+      "answer": "C",
+      "isRevealed": false,
+      "input": ""
+    },
+    "1": {
+      "answer": "A",
+      "isRevealed": false,
+      "input": ""
+    },
+    "2": {
+      "answer": "L",
+      "isRevealed": false,
+      "input": ""
+    },
+    "3": {
+      "answer": "C",
+      "isRevealed": false,
+      "input": ""
+    },
+    "4": {
+      "answer": "I",
+      "isRevealed": false,
+      "input": ""
+    },
+    "5": {
+      "answer": "U",
+      "isRevealed": false,
+      "input": ""
+    },
+    "6": {
+      "answer": "M",
+      "isRevealed": false,
+      "input": ""
+    }
+  },
+  "config": [
+    7
+  ],
+  "par": 3,
+  "explainerVideo": "https://youtu.be/JnHIUYu2RrM",
+  "extraExplainerVideos": [
+    {
+      "videoUrl": "https://youtu.be/DeFekzb38-o",
+      "thumbnail": "https://i.ytimg.com/vi/DeFekzb38-o/maxresdefault.jpg",
+      "creator": null
+    },
+    {
+      "videoUrl": "https://youtu.be/xJ3XYgpq1pE",
+      "thumbnail": "https://i.ytimg.com/vi/xJ3XYgpq1pE/maxresdefault.jpg",
+      "creator": null
+    }
+  ],
+  "date": "2026-12-04",
+  "thumbnail": "https://i.ytimg.com/vi/JnHIUYu2RrM/maxresdefault.jpg",
+  "setterName": "Steve Knight",
+  "hints": [
+    {
+      "text": "This clue's indicators are 'nurses' and 'rearranged'. One is an anagram indicator telling us to put some neighbouring letters into a new order. The other is a containing indicator telling us that some fodder will hold other fodder within it.",
+      "type": "indicators",
+      "colour": "pink",
+      "highlighting": [
+        [
+          12,
+          18
+        ],
+        [
+          19,
+          29
+        ]
+      ]
+    },
+    {
+      "text": "This clue's fodder is 'Unflustered' and 'ICU'. We'll need to find a substitute for one of these and use it with the letters of the other to construct our answer, as guided by the clue's indicator(s).",
+      "type": "fodder",
+      "colour": "yellow",
+      "highlighting": [
+        [
+          0,
+          11
+        ],
+        [
+          30,
+          33
+        ]
+      ]
+    },
+    {
+      "text": "Our definition here is '20 on the table?', and our answer will fit this description, with the question mark suggesting a playful reading.",
+      "type": "definition",
+      "colour": "blue",
+      "highlighting": [
+        [
+          38,
+          54
+        ]
+      ]
+    }
+  ],
+  "parDetails": {
+    "averagePar": 3,
+    "solveCount": 23449,
+    "anonSolverCount": 20223,
+    "medianSolveTimeSeconds": null,
+    "solveTimeP33Seconds": null,
+    "solveTimeP67Seconds": null,
+    "solveTimeBands": null
+  },
+  "hasBonus": false
+}
