@@ -1,0 +1,135 @@
+{
+  "puzzleId": "015f0918-4e81-44d1-8eae-d8d74095343e",
+  "letterRevealOrder": [
+    2,
+    4,
+    0,
+    1,
+    3
+  ],
+  "hint": null,
+  "clue": [
+    {
+      "text": "I",
+      "type": null
+    },
+    {
+      "text": "dipped",
+      "type": null
+    },
+    {
+      "text": "into",
+      "type": null
+    },
+    {
+      "text": "my",
+      "type": null
+    },
+    {
+      "text": "savings?",
+      "type": null
+    }
+  ],
+  "answer": "MONEY",
+  "puzzlePieces": {
+    "0": {
+      "answer": "M",
+      "isRevealed": false,
+      "input": ""
+    },
+    "1": {
+      "answer": "O",
+      "isRevealed": false,
+      "input": ""
+    },
+    "2": {
+      "answer": "N",
+      "isRevealed": false,
+      "input": ""
+    },
+    "3": {
+      "answer": "E",
+      "isRevealed": false,
+      "input": ""
+    },
+    "4": {
+      "answer": "Y",
+      "isRevealed": false,
+      "input": ""
+    }
+  },
+  "config": [
+    5
+  ],
+  "par": 2,
+  "explainerVideo": "https://youtu.be/LulTu_jF9Nw",
+  "extraExplainerVideos": [
+    {
+      "videoUrl": "https://youtu.be/4f8SrlhYUs0",
+      "thumbnail": "https://i.ytimg.com/vi/4f8SrlhYUs0/maxresdefault.jpg",
+      "creator": null
+    },
+    {
+      "videoUrl": "https://youtu.be/rwWDRVewRBE",
+      "thumbnail": "https://i.ytimg.com/vi/rwWDRVewRBE/maxresdefault.jpg",
+      "creator": null
+    },
+    {
+      "videoUrl": "https://youtu.be/tU3ylmgbY3E",
+      "thumbnail": "https://i.ytimg.com/vi/tU3ylmgbY3E/maxresdefault.jpg",
+      "creator": null
+    }
+  ],
+  "date": "2026-12-06",
+  "thumbnail": "https://i.ytimg.com/vi/LulTu_jF9Nw/maxresdefault.jpg",
+  "setterName": "Member: Cole Baron",
+  "hints": [
+    {
+      "text": "This clue's indicator is 'dipped into', and it's a containing indicator. Some fodder will dip into other fodder, going inside it.",
+      "type": "indicators",
+      "colour": "pink",
+      "highlighting": [
+        [
+          2,
+          13
+        ]
+      ]
+    },
+    {
+      "text": "This clue's fodder is 'I' and 'my'. We'll need to find a substitute for one of these and use it with the letters of the other to construct our answer, as guided by the clue's indicator(s).",
+      "type": "fodder",
+      "colour": "yellow",
+      "highlighting": [
+        [
+          0,
+          1
+        ],
+        [
+          14,
+          16
+        ]
+      ]
+    },
+    {
+      "text": "Our definition here is 'savings?', and our answer will fit this description.",
+      "type": "definition",
+      "colour": "blue",
+      "highlighting": [
+        [
+          17,
+          25
+        ]
+      ]
+    }
+  ],
+  "parDetails": {
+    "averagePar": 2,
+    "solveCount": 3805,
+    "anonSolverCount": 1853,
+    "medianSolveTimeSeconds": null,
+    "solveTimeP33Seconds": null,
+    "solveTimeP67Seconds": null,
+    "solveTimeBands": null
+  },
+  "hasBonus": true
+}
