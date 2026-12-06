@@ -1,0 +1,147 @@
+{
+  "puzzleId": "8b08c90a-0ec0-400d-b4fb-f5c6b5c6ded1",
+  "letterRevealOrder": [
+    0,
+    4,
+    2,
+    5,
+    1,
+    3
+  ],
+  "hint": null,
+  "clue": [
+    {
+      "text": "Family",
+      "type": null
+    },
+    {
+      "text": "film",
+      "type": null
+    },
+    {
+      "text": "classic",
+      "type": null
+    },
+    {
+      "text": "loses",
+      "type": null
+    },
+    {
+      "text": "copyright",
+      "type": null
+    },
+    {
+      "text": "protection,",
+      "type": null
+    },
+    {
+      "text": "finally",
+      "type": null
+    },
+    {
+      "text": "plagiarisable?",
+      "type": null
+    }
+  ],
+  "answer": "LASSIE",
+  "puzzlePieces": {
+    "0": {
+      "answer": "L",
+      "isRevealed": false,
+      "input": ""
+    },
+    "1": {
+      "answer": "A",
+      "isRevealed": false,
+      "input": ""
+    },
+    "2": {
+      "answer": "S",
+      "isRevealed": false,
+      "input": ""
+    },
+    "3": {
+      "answer": "S",
+      "isRevealed": false,
+      "input": ""
+    },
+    "4": {
+      "answer": "I",
+      "isRevealed": false,
+      "input": ""
+    },
+    "5": {
+      "answer": "E",
+      "isRevealed": false,
+      "input": ""
+    }
+  },
+  "config": [
+    6
+  ],
+  "par": 2,
+  "explainerVideo": "https://youtu.be/M1Q4DoyKK8s",
+  "extraExplainerVideos": [
+    {
+      "videoUrl": "https://youtu.be/jM4Oi2zerNI",
+      "thumbnail": "https://i.ytimg.com/vi/jM4Oi2zerNI/maxresdefault.jpg",
+      "creator": null
+    }
+  ],
+  "date": "2026-12-07",
+  "thumbnail": "https://i.ytimg.com/vi/M1Q4DoyKK8s/maxresdefault.jpg",
+  "setterName": "Liam Runnalls",
+  "hints": [
+    {
+      "text": "This clue's indicators are 'loses copyright protection' and 'finally'. One is a selection indicator naming the position of an important letter in a neighbouring word. The other is a deletion indicator creatively suggesting what we need to remove from neighbouring fodder.",
+      "type": "indicators",
+      "colour": "pink",
+      "highlighting": [
+        [
+          20,
+          46
+        ],
+        [
+          48,
+          55
+        ]
+      ]
+    },
+    {
+      "text": "This clue's fodder is 'classic' and 'plagiarisable'. We'll use these letters (or some of them) to construct our answer, as guided by the clue's indicator(s).",
+      "type": "fodder",
+      "colour": "yellow",
+      "highlighting": [
+        [
+          12,
+          19
+        ],
+        [
+          56,
+          69
+        ]
+      ]
+    },
+    {
+      "text": "Our definition here is 'Family film', and our answer will fit this description.",
+      "type": "definition",
+      "colour": "blue",
+      "highlighting": [
+        [
+          0,
+          11
+        ]
+      ]
+    }
+  ],
+  "parDetails": {
+    "averagePar": 2,
+    "solveCount": 4337,
+    "anonSolverCount": 1688,
+    "medianSolveTimeSeconds": null,
+    "solveTimeP33Seconds": null,
+    "solveTimeP67Seconds": null,
+    "solveTimeBands": null
+  },
+  "hasBonus": false
+}
