@@ -1,0 +1,139 @@
+{
+  "puzzleId": "9f7c0245-ccc0-4c2c-bdb3-056c641d9375",
+  "letterRevealOrder": [
+    2,
+    0,
+    4,
+    3,
+    1,
+    5
+  ],
+  "hint": null,
+  "clue": [
+    {
+      "text": "Slightly",
+      "type": null
+    },
+    {
+      "text": "shifted",
+      "type": null
+    },
+    {
+      "text": "what",
+      "type": null
+    },
+    {
+      "text": "is",
+      "type": null
+    },
+    {
+      "text": "budgeted",
+      "type": null
+    },
+    {
+      "text": "after",
+      "type": null
+    },
+    {
+      "text": "Q3",
+      "type": null
+    },
+    {
+      "text": "loss?",
+      "type": null
+    }
+  ],
+  "answer": "BUDGED",
+  "puzzlePieces": {
+    "0": {
+      "answer": "B",
+      "isRevealed": false,
+      "input": ""
+    },
+    "1": {
+      "answer": "U",
+      "isRevealed": false,
+      "input": ""
+    },
+    "2": {
+      "answer": "D",
+      "isRevealed": false,
+      "input": ""
+    },
+    "3": {
+      "answer": "G",
+      "isRevealed": false,
+      "input": ""
+    },
+    "4": {
+      "answer": "E",
+      "isRevealed": false,
+      "input": ""
+    },
+    "5": {
+      "answer": "D",
+      "isRevealed": false,
+      "input": ""
+    }
+  },
+  "config": [
+    6
+  ],
+  "par": 2,
+  "explainerVideo": "https://youtu.be/56FRmrg96Rk",
+  "extraExplainerVideos": [
+    {
+      "videoUrl": "https://youtu.be/pYgRqQsehqs",
+      "thumbnail": "https://i.ytimg.com/vi/pYgRqQsehqs/maxresdefault.jpg",
+      "creator": null
+    }
+  ],
+  "date": "2026-12-09",
+  "thumbnail": "https://i.ytimg.com/vi/56FRmrg96Rk/maxresdefault.jpg",
+  "setterName": "Liam Runnalls",
+  "hints": [
+    {
+      "text": "This clue's indicator is 'after Q3 loss', and it's a deletion indicator specifying which portion of a neighbouring word to remove.",
+      "type": "indicators",
+      "colour": "pink",
+      "highlighting": [
+        [
+          34,
+          47
+        ]
+      ]
+    },
+    {
+      "text": "This clue's fodder is 'budgeted'. We'll use these letters (or some of them) to construct our answer, as guided by the clue's indicator(s).",
+      "type": "fodder",
+      "colour": "yellow",
+      "highlighting": [
+        [
+          25,
+          33
+        ]
+      ]
+    },
+    {
+      "text": "Our definition here is 'Slightly shifted', and our answer will be another word for that.",
+      "type": "definition",
+      "colour": "blue",
+      "highlighting": [
+        [
+          0,
+          16
+        ]
+      ]
+    }
+  ],
+  "parDetails": {
+    "averagePar": 1,
+    "solveCount": 2064,
+    "anonSolverCount": 807,
+    "medianSolveTimeSeconds": null,
+    "solveTimeP33Seconds": null,
+    "solveTimeP67Seconds": null,
+    "solveTimeBands": null
+  },
+  "hasBonus": false
+}
