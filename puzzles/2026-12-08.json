@@ -1,0 +1,167 @@
+{
+  "puzzleId": "3ce218db-081f-4ac6-b6e1-52d8ce858338",
+  "letterRevealOrder": [
+    2,
+    0,
+    6,
+    4,
+    1,
+    5,
+    3,
+    7
+  ],
+  "hint": null,
+  "clue": [
+    {
+      "text": "Ancient",
+      "type": null
+    },
+    {
+      "text": "ruins",
+      "type": null
+    },
+    {
+      "text": "include",
+      "type": null
+    },
+    {
+      "text": "what’s",
+      "type": null
+    },
+    {
+      "text": "left",
+      "type": null
+    },
+    {
+      "text": "of",
+      "type": null
+    },
+    {
+      "text": "Stonehenge,",
+      "type": null
+    },
+    {
+      "text": "for",
+      "type": null
+    },
+    {
+      "text": "example",
+      "type": null
+    }
+  ],
+  "answer": "INSTANCE",
+  "puzzlePieces": {
+    "0": {
+      "answer": "I",
+      "isRevealed": false,
+      "input": ""
+    },
+    "1": {
+      "answer": "N",
+      "isRevealed": false,
+      "input": ""
+    },
+    "2": {
+      "answer": "S",
+      "isRevealed": false,
+      "input": ""
+    },
+    "3": {
+      "answer": "T",
+      "isRevealed": false,
+      "input": ""
+    },
+    "4": {
+      "answer": "A",
+      "isRevealed": false,
+      "input": ""
+    },
+    "5": {
+      "answer": "N",
+      "isRevealed": false,
+      "input": ""
+    },
+    "6": {
+      "answer": "C",
+      "isRevealed": false,
+      "input": ""
+    },
+    "7": {
+      "answer": "E",
+      "isRevealed": false,
+      "input": ""
+    }
+  },
+  "config": [
+    8
+  ],
+  "par": 3,
+  "explainerVideo": "https://youtu.be/r8lA5RbWl4k",
+  "extraExplainerVideos": [
+    {
+      "videoUrl": "https://youtu.be/aGUMcI739zU",
+      "thumbnail": "https://i.ytimg.com/vi/aGUMcI739zU/maxresdefault.jpg",
+      "creator": null
+    }
+  ],
+  "date": "2026-12-08",
+  "thumbnail": "https://i.ytimg.com/vi/r8lA5RbWl4k/maxresdefault.jpg",
+  "setterName": "Member: LCameron",
+  "hints": [
+    {
+      "text": "This clue's indicators are 'ruins', 'include' and 'what’s left of'. One is a containing indicator telling us to place some fodder within other fodder. Another is a selection indicator naming the position of an important letter in a neighbouring word. There is also an anagram indicator suggesting that a neighbouring word will be wrecked, with its letters rearranged into a new order.",
+      "type": "indicators",
+      "colour": "pink",
+      "highlighting": [
+        [
+          8,
+          13
+        ],
+        [
+          14,
+          21
+        ],
+        [
+          22,
+          36
+        ]
+      ]
+    },
+    {
+      "text": "This clue's fodder is 'Ancient' and 'Stonehenge'. We'll use these letters (or some of them) to construct our answer, as guided by the clue's indicator(s).",
+      "type": "fodder",
+      "colour": "yellow",
+      "highlighting": [
+        [
+          0,
+          7
+        ],
+        [
+          37,
+          47
+        ]
+      ]
+    },
+    {
+      "text": "Our definition here is 'example', and our answer will be another word for that.",
+      "type": "definition",
+      "colour": "blue",
+      "highlighting": [
+        [
+          53,
+          60
+        ]
+      ]
+    }
+  ],
+  "parDetails": {
+    "averagePar": 2,
+    "solveCount": 11758,
+    "anonSolverCount": 7743,
+    "medianSolveTimeSeconds": null,
+    "solveTimeP33Seconds": null,
+    "solveTimeP67Seconds": null,
+    "solveTimeBands": null
+  },
+  "hasBonus": false
+}
