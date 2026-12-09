@@ -1,0 +1,170 @@
+{
+  "puzzleId": "39239dfb-9b9d-42b0-8687-9b8cc5f20b3f",
+  "letterRevealOrder": [
+    2,
+    0,
+    4,
+    3,
+    1,
+    5
+  ],
+  "hint": null,
+  "clue": [
+    {
+      "text": "Key",
+      "type": null
+    },
+    {
+      "text": "striker",
+      "type": null
+    },
+    {
+      "text": "taking",
+      "type": null
+    },
+    {
+      "text": "Germany",
+      "type": null
+    },
+    {
+      "text": "past",
+      "type": null
+    },
+    {
+      "text": "Finland",
+      "type": null
+    },
+    {
+      "text": "on",
+      "type": null
+    },
+    {
+      "text": "the",
+      "type": null
+    },
+    {
+      "text": "scoreboard?",
+      "type": null
+    }
+  ],
+  "answer": "FINGER",
+  "puzzlePieces": {
+    "0": {
+      "answer": "F",
+      "isRevealed": false,
+      "input": ""
+    },
+    "1": {
+      "answer": "I",
+      "isRevealed": false,
+      "input": ""
+    },
+    "2": {
+      "answer": "N",
+      "isRevealed": false,
+      "input": ""
+    },
+    "3": {
+      "answer": "G",
+      "isRevealed": false,
+      "input": ""
+    },
+    "4": {
+      "answer": "E",
+      "isRevealed": false,
+      "input": ""
+    },
+    "5": {
+      "answer": "R",
+      "isRevealed": false,
+      "input": ""
+    }
+  },
+  "config": [
+    6
+  ],
+  "par": 2,
+  "explainerVideo": "https://youtu.be/O7lrkF-0nMw",
+  "extraExplainerVideos": [
+    {
+      "videoUrl": "https://youtu.be/2WtlS60sO10",
+      "thumbnail": "https://i.ytimg.com/vi/2WtlS60sO10/maxresdefault.jpg",
+      "creator": null
+    },
+    {
+      "videoUrl": "https://youtu.be/W42_B__rauc",
+      "thumbnail": "https://i.ytimg.com/vi/W42_B__rauc/maxresdefault.jpg",
+      "creator": "Angas Bonus Clues"
+    },
+    {
+      "videoUrl": "https://youtu.be/D94aqIl-aW8",
+      "thumbnail": "https://i.ytimg.com/vi/D94aqIl-aW8/maxresdefault.jpg",
+      "creator": "Editor Solves"
+    },
+    {
+      "videoUrl": "https://youtu.be/FVnQILkgodg",
+      "thumbnail": "https://i.ytimg.com/vi/FVnQILkgodg/maxresdefault.jpg",
+      "creator": "Editor Solves"
+    }
+  ],
+  "date": "2026-12-10",
+  "thumbnail": "https://i.ytimg.com/vi/O7lrkF-0nMw/maxresdefault.jpg",
+  "setterName": "Member: Chris H and Liam",
+  "hints": [
+    {
+      "text": "This clue's indicators are 'taking ... past' and 'on the scoreboard'. One is a guided substitution indicator telling us the context in which to find substitutes for some neighbouring fodder. The other is a repositioning indicator telling us the order in which to arrange our fodder.",
+      "type": "indicators",
+      "colour": "pink",
+      "highlighting": [
+        [
+          12,
+          18
+        ],
+        [
+          27,
+          31
+        ],
+        [
+          40,
+          57
+        ]
+      ]
+    },
+    {
+      "text": "This clue's fodder is 'Germany' and 'Finland'. We'll need to find substitutes for both of these to construct our answer, as guided by the clue's indicator(s).",
+      "type": "fodder",
+      "colour": "yellow",
+      "highlighting": [
+        [
+          19,
+          26
+        ],
+        [
+          32,
+          39
+        ]
+      ]
+    },
+    {
+      "text": "Our definition here is 'Key striker', and our answer will fit this description, with the clue's question mark suggesting a playful reading.",
+      "type": "definition",
+      "colour": "blue",
+      "highlighting": [
+        [
+          0,
+          11
+        ]
+      ]
+    }
+  ],
+  "parDetails": {
+    "averagePar": 1,
+    "solveCount": 47,
+    "anonSolverCount": 2,
+    "medianSolveTimeSeconds": null,
+    "solveTimeP33Seconds": null,
+    "solveTimeP67Seconds": null,
+    "solveTimeBands": null
+  },
+  "hasBonus": true
+}
