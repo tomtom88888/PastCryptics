@@ -1,0 +1,172 @@
+{
+  "puzzleId": "925f35e1-f45e-4da4-a0aa-d0722537c996",
+  "letterRevealOrder": [
+    0,
+    8,
+    4,
+    2,
+    6,
+    5,
+    9,
+    1,
+    7,
+    3
+  ],
+  "hint": null,
+  "clue": [
+    {
+      "text": "Flip",
+      "type": null
+    },
+    {
+      "text": "from",
+      "type": null
+    },
+    {
+      "text": "season",
+      "type": null
+    },
+    {
+      "text": "to",
+      "type": null
+    },
+    {
+      "text": "season",
+      "type": null
+    },
+    {
+      "text": "on",
+      "type": null
+    },
+    {
+      "text": "a",
+      "type": null
+    },
+    {
+      "text": "podcast?",
+      "type": null
+    }
+  ],
+  "answer": "SOMERSAULT",
+  "puzzlePieces": {
+    "0": {
+      "answer": "S",
+      "isRevealed": false,
+      "input": ""
+    },
+    "1": {
+      "answer": "O",
+      "isRevealed": false,
+      "input": ""
+    },
+    "2": {
+      "answer": "M",
+      "isRevealed": false,
+      "input": ""
+    },
+    "3": {
+      "answer": "E",
+      "isRevealed": false,
+      "input": ""
+    },
+    "4": {
+      "answer": "R",
+      "isRevealed": false,
+      "input": ""
+    },
+    "5": {
+      "answer": "S",
+      "isRevealed": false,
+      "input": ""
+    },
+    "6": {
+      "answer": "A",
+      "isRevealed": false,
+      "input": ""
+    },
+    "7": {
+      "answer": "U",
+      "isRevealed": false,
+      "input": ""
+    },
+    "8": {
+      "answer": "L",
+      "isRevealed": false,
+      "input": ""
+    },
+    "9": {
+      "answer": "T",
+      "isRevealed": false,
+      "input": ""
+    }
+  },
+  "config": [
+    10
+  ],
+  "par": 3,
+  "explainerVideo": "https://youtu.be/RVRm8ltKc_c",
+  "extraExplainerVideos": [
+    {
+      "videoUrl": "https://youtu.be/jU5VHSFEsts",
+      "thumbnail": "https://i.ytimg.com/vi/jU5VHSFEsts/maxresdefault.jpg",
+      "creator": null
+    },
+    {
+      "videoUrl": "https://youtu.be/k4g37mhpYWk",
+      "thumbnail": "https://i.ytimg.com/vi/k4g37mhpYWk/maxresdefault.jpg",
+      "creator": "Angas & Liam Weekly Wrap"
+    }
+  ],
+  "date": "2026-12-11",
+  "thumbnail": "https://i.ytimg.com/vi/RVRm8ltKc_c/maxresdefault.jpg",
+  "setterName": "Member: Bluejay",
+  "hints": [
+    {
+      "text": "This clue's indicator is 'on a podcast' and it's a homophone indicator, guiding us to listen to some neighbouring fodder – as if it were on a podcast – and find another word that sounds similar yet matches our definition.",
+      "type": "indicators",
+      "colour": "pink",
+      "highlighting": [
+        [
+          27,
+          39
+        ]
+      ]
+    },
+    {
+      "text": "This clue's fodder is 'season' and 'to season'. We'll need to find a different substitute for each of these and use them to construct our answer, as guided by the clue's indicator(s).",
+      "type": "fodder",
+      "colour": "yellow",
+      "highlighting": [
+        [
+          10,
+          16
+        ],
+        [
+          17,
+          26
+        ]
+      ]
+    },
+    {
+      "text": "Our definition here is 'Flip', and our answer will be another word for that.",
+      "type": "definition",
+      "colour": "blue",
+      "highlighting": [
+        [
+          0,
+          4
+        ]
+      ]
+    }
+  ],
+  "parDetails": {
+    "averagePar": 5,
+    "solveCount": 5386,
+    "anonSolverCount": 2412,
+    "medianSolveTimeSeconds": null,
+    "solveTimeP33Seconds": null,
+    "solveTimeP67Seconds": null,
+    "solveTimeBands": null
+  },
+  "hasBonus": false
+}
