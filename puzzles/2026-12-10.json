@@ -158,9 +158,9 @@
     }
   ],
   "parDetails": {
-    "averagePar": 1,
-    "solveCount": 47,
-    "anonSolverCount": 2,
+    "averagePar": 2,
+    "solveCount": 13371,
+    "anonSolverCount": 9515,
     "medianSolveTimeSeconds": null,
     "solveTimeP33Seconds": null,
     "solveTimeP67Seconds": null,
