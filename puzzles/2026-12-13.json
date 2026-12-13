@@ -1,0 +1,143 @@
+{
+  "puzzleId": "dd42dea5-c49a-416c-9990-b124c02d3e67",
+  "letterRevealOrder": [
+    0,
+    4,
+    2,
+    5,
+    1,
+    3
+  ],
+  "hint": null,
+  "clue": [
+    {
+      "text": "Label",
+      "type": null
+    },
+    {
+      "text": "catches",
+      "type": null
+    },
+    {
+      "text": "Pink",
+      "type": null
+    },
+    {
+      "text": "deleting",
+      "type": null
+    },
+    {
+      "text": "her",
+      "type": null
+    },
+    {
+      "text": "latest",
+      "type": null
+    },
+    {
+      "text": "recording",
+      "type": null
+    }
+  ],
+  "answer": "TAPING",
+  "puzzlePieces": {
+    "0": {
+      "answer": "T",
+      "isRevealed": false,
+      "input": ""
+    },
+    "1": {
+      "answer": "A",
+      "isRevealed": false,
+      "input": ""
+    },
+    "2": {
+      "answer": "P",
+      "isRevealed": false,
+      "input": ""
+    },
+    "3": {
+      "answer": "I",
+      "isRevealed": false,
+      "input": ""
+    },
+    "4": {
+      "answer": "N",
+      "isRevealed": false,
+      "input": ""
+    },
+    "5": {
+      "answer": "G",
+      "isRevealed": false,
+      "input": ""
+    }
+  },
+  "config": [
+    6
+  ],
+  "par": 2,
+  "explainerVideo": "https://youtu.be/6aAzwjnTRRY",
+  "extraExplainerVideos": [
+    {
+      "videoUrl": "https://youtu.be/t104cSVFn2s",
+      "thumbnail": "https://i.ytimg.com/vi/t104cSVFn2s/maxresdefault.jpg",
+      "creator": null
+    }
+  ],
+  "date": "2026-12-13",
+  "thumbnail": "https://i.ytimg.com/vi/6aAzwjnTRRY/maxresdefault.jpg",
+  "setterName": "Liam Runnalls",
+  "hints": [
+    {
+      "text": "This clue's indicators are 'catches' and 'deleting her latest'. One is a deletion indicator telling us that a neighbouring word will lose its final letter, with 'her' helping us identify which word. The other is a containing indicator telling us that some fodder will capture other fodder within it.",
+      "type": "indicators",
+      "colour": "pink",
+      "highlighting": [
+        [
+          6,
+          13
+        ],
+        [
+          19,
+          38
+        ]
+      ]
+    },
+    {
+      "text": "This clue's fodder is 'Label' and 'Pink'. We'll need to find a substitute for one of these and use it with the letters of the other to construct our answer, as guided by the clue's indicator(s).",
+      "type": "fodder",
+      "colour": "yellow",
+      "highlighting": [
+        [
+          0,
+          5
+        ],
+        [
+          14,
+          18
+        ]
+      ]
+    },
+    {
+      "text": "Our definition here is 'recording', and our answer will be another word for that.",
+      "type": "definition",
+      "colour": "blue",
+      "highlighting": [
+        [
+          39,
+          48
+        ]
+      ]
+    }
+  ],
+  "parDetails": {
+    "averagePar": 2,
+    "solveCount": 13247,
+    "anonSolverCount": 10429,
+    "medianSolveTimeSeconds": null,
+    "solveTimeP33Seconds": null,
+    "solveTimeP67Seconds": null,
+    "solveTimeBands": null
+  },
+  "hasBonus": false
+}
