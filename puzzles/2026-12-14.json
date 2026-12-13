@@ -1,0 +1,137 @@
+{
+  "puzzleId": "95988d7d-8e39-4d33-9eeb-3db08bbdbbb5",
+  "letterRevealOrder": [
+    2,
+    0,
+    1
+  ],
+  "hint": null,
+  "clue": [
+    {
+      "text": "Noticed",
+      "type": null
+    },
+    {
+      "text": "washhouse",
+      "type": null
+    },
+    {
+      "text": "without",
+      "type": null
+    },
+    {
+      "text": "water.",
+      "type": null
+    },
+    {
+      "text": "No",
+      "type": null
+    },
+    {
+      "text": "use",
+      "type": null
+    },
+    {
+      "text": "going",
+      "type": null
+    },
+    {
+      "text": "back",
+      "type": null
+    }
+  ],
+  "answer": "SAW",
+  "puzzlePieces": {
+    "0": {
+      "answer": "S",
+      "isRevealed": false,
+      "input": ""
+    },
+    "1": {
+      "answer": "A",
+      "isRevealed": false,
+      "input": ""
+    },
+    "2": {
+      "answer": "W",
+      "isRevealed": false,
+      "input": ""
+    }
+  },
+  "config": [
+    3
+  ],
+  "par": 2,
+  "explainerVideo": "https://youtu.be/iZgq7Hj0SZA",
+  "extraExplainerVideos": [
+    {
+      "videoUrl": "https://youtu.be/xcQlnh_wbq4",
+      "thumbnail": "https://i.ytimg.com/vi/xcQlnh_wbq4/maxresdefault.jpg",
+      "creator": null
+    }
+  ],
+  "date": "2026-12-14",
+  "thumbnail": "https://i.ytimg.com/vi/iZgq7Hj0SZA/maxresdefault.jpg",
+  "setterName": "Member: Chris H",
+  "hints": [
+    {
+      "text": "This clue's indicators are 'without', 'No' and 'going back'. One is a reversal indicator telling us to turn some fodder around, reversing the order of its letters. The other two are deletion indicators telling us to remove some fodder from other fodder.",
+      "type": "indicators",
+      "colour": "pink",
+      "highlighting": [
+        [
+          18,
+          25
+        ],
+        [
+          33,
+          35
+        ],
+        [
+          40,
+          50
+        ]
+      ]
+    },
+    {
+      "text": "This clue's fodder is 'washhouse', 'water' and 'use'. We'll need to find a substitute for one of these and use it with the letters of the others to construct our answer, as guided by the clue's indicator(s).",
+      "type": "fodder",
+      "colour": "yellow",
+      "highlighting": [
+        [
+          8,
+          17
+        ],
+        [
+          26,
+          32
+        ],
+        [
+          36,
+          39
+        ]
+      ]
+    },
+    {
+      "text": "Our definition here is 'Noticed', and our answer will be another word for that.",
+      "type": "definition",
+      "colour": "blue",
+      "highlighting": [
+        [
+          0,
+          7
+        ]
+      ]
+    }
+  ],
+  "parDetails": {
+    "averagePar": 1,
+    "solveCount": 6137,
+    "anonSolverCount": 2435,
+    "medianSolveTimeSeconds": null,
+    "solveTimeP33Seconds": null,
+    "solveTimeP67Seconds": null,
+    "solveTimeBands": null
+  },
+  "hasBonus": false
+}
