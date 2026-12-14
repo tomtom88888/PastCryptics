@@ -1,0 +1,129 @@
+{
+  "puzzleId": "afd9d7ef-e381-4693-9ccc-b71fffad9e51",
+  "letterRevealOrder": [
+    4,
+    0,
+    2,
+    3,
+    1,
+    5
+  ],
+  "hint": null,
+  "clue": [
+    {
+      "text": "Secure",
+      "type": null
+    },
+    {
+      "text": "after",
+      "type": null
+    },
+    {
+      "text": "distress!",
+      "type": null
+    }
+  ],
+  "answer": "RESCUE",
+  "puzzlePieces": {
+    "0": {
+      "answer": "R",
+      "isRevealed": false,
+      "input": ""
+    },
+    "1": {
+      "answer": "E",
+      "isRevealed": false,
+      "input": ""
+    },
+    "2": {
+      "answer": "S",
+      "isRevealed": false,
+      "input": ""
+    },
+    "3": {
+      "answer": "C",
+      "isRevealed": false,
+      "input": ""
+    },
+    "4": {
+      "answer": "U",
+      "isRevealed": false,
+      "input": ""
+    },
+    "5": {
+      "answer": "E",
+      "isRevealed": false,
+      "input": ""
+    }
+  },
+  "config": [
+    6
+  ],
+  "par": 2,
+  "explainerVideo": "https://youtu.be/37bYn1STImc",
+  "extraExplainerVideos": [
+    {
+      "videoUrl": "https://youtu.be/k0l-1xz8kQM",
+      "thumbnail": "https://i.ytimg.com/vi/k0l-1xz8kQM/maxresdefault.jpg",
+      "creator": null
+    },
+    {
+      "videoUrl": "https://youtu.be/5Vky844b0rw",
+      "thumbnail": "https://i.ytimg.com/vi/5Vky844b0rw/maxresdefault.jpg",
+      "creator": null
+    },
+    {
+      "videoUrl": "https://youtu.be/H59uAA8E-Dk",
+      "thumbnail": "https://i.ytimg.com/vi/H59uAA8E-Dk/maxresdefault.jpg",
+      "creator": null
+    }
+  ],
+  "date": "2026-12-15",
+  "thumbnail": "https://i.ytimg.com/vi/37bYn1STImc/maxresdefault.jpg",
+  "setterName": "Member: Noah Eliot",
+  "hints": [
+    {
+      "text": "This clue's indicator is 'after distress', and it's an anagram indicator. A neighbouring word has experienced distress, and its letters have ended up in a new order.",
+      "type": "indicators",
+      "colour": "pink",
+      "highlighting": [
+        [
+          7,
+          21
+        ]
+      ]
+    },
+    {
+      "text": "This clue's fodder is 'Secure'. We'll use these letters to construct our answer, as guided by the clue's indicator(s).",
+      "type": "fodder",
+      "colour": "yellow",
+      "highlighting": [
+        [
+          0,
+          6
+        ]
+      ]
+    },
+    {
+      "text": "This is an &lit clue, meaning the whole clue serves as both definition and wordplay. Our answer will fit the description given by the whole clue.",
+      "type": "definition",
+      "colour": "blue",
+      "highlighting": [
+        [
+          0,
+          22
+        ]
+      ]
+    }
+  ],
+  "parDetails": {
+    "averagePar": 1,
+    "solveCount": 488,
+    "anonSolverCount": 66,
+    "medianSolveTimeSeconds": null,
+    "solveTimeP33Seconds": null,
+    "solveTimeP67Seconds": null,
+    "solveTimeBands": null
+  },
+  "hasBonus": true
+}
