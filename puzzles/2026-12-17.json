@@ -1,0 +1,145 @@
+{
+  "puzzleId": "d1fd2a47-413f-4aba-8c16-ad5311983626",
+  "letterRevealOrder": [
+    2,
+    0,
+    4,
+    1,
+    3
+  ],
+  "hint": null,
+  "clue": [
+    {
+      "text": "Distraction",
+      "type": null
+    },
+    {
+      "text": "leads",
+      "type": null
+    },
+    {
+      "text": "to",
+      "type": null
+    },
+    {
+      "text": "deadline",
+      "type": null
+    },
+    {
+      "text": "elapsing",
+      "type": null
+    },
+    {
+      "text": "and",
+      "type": null
+    },
+    {
+      "text": "boy’s",
+      "type": null
+    },
+    {
+      "text": "grade",
+      "type": null
+    },
+    {
+      "text": "worsening?",
+      "type": null
+    }
+  ],
+  "answer": "DECOY",
+  "puzzlePieces": {
+    "0": {
+      "answer": "D",
+      "isRevealed": false,
+      "input": ""
+    },
+    "1": {
+      "answer": "E",
+      "isRevealed": false,
+      "input": ""
+    },
+    "2": {
+      "answer": "C",
+      "isRevealed": false,
+      "input": ""
+    },
+    "3": {
+      "answer": "O",
+      "isRevealed": false,
+      "input": ""
+    },
+    "4": {
+      "answer": "Y",
+      "isRevealed": false,
+      "input": ""
+    }
+  },
+  "config": [
+    5
+  ],
+  "par": 2,
+  "explainerVideo": "https://youtu.be/VyInVXCtPtg",
+  "extraExplainerVideos": [
+    {
+      "videoUrl": "https://youtu.be/A9CezwSYt-I",
+      "thumbnail": "https://i.ytimg.com/vi/A9CezwSYt-I/maxresdefault.jpg",
+      "creator": "Editor Solves"
+    }
+  ],
+  "date": "2026-12-17",
+  "thumbnail": "https://i.ytimg.com/vi/VyInVXCtPtg/maxresdefault.jpg",
+  "setterName": "Member: Noah Eliot",
+  "hints": [
+    {
+      "text": "This clue's indicators are 'leads to' and 'grade worsening?'. One is a transformation indicator suggesting that a letter in a neighbouring word will change. The other is a selection indicator naming the positions of important letters in neighbouring words. The question mark flags some stretchiness in the wordplay.",
+      "type": "indicators",
+      "colour": "pink",
+      "highlighting": [
+        [
+          12,
+          20
+        ],
+        [
+          49,
+          65
+        ]
+      ]
+    },
+    {
+      "text": "This clue's fodder is 'deadline elapsing' and 'boy'. We'll use these letters (or some of them) to construct our answer, as guided by the clue's indicator(s).",
+      "type": "fodder",
+      "colour": "yellow",
+      "highlighting": [
+        [
+          21,
+          38
+        ],
+        [
+          43,
+          46
+        ]
+      ]
+    },
+    {
+      "text": "Our definition here is 'Distraction', and our answer will be another word for that.",
+      "type": "definition",
+      "colour": "blue",
+      "highlighting": [
+        [
+          0,
+          11
+        ]
+      ]
+    }
+  ],
+  "parDetails": {
+    "averagePar": 2,
+    "solveCount": 4381,
+    "anonSolverCount": 2335,
+    "medianSolveTimeSeconds": null,
+    "solveTimeP33Seconds": null,
+    "solveTimeP67Seconds": null,
+    "solveTimeBands": null
+  },
+  "hasBonus": false
+}
