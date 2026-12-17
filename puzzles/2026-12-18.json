@@ -1,0 +1,162 @@
+{
+  "puzzleId": "15c74603-c852-4501-a7b3-b79cf33fc93a",
+  "letterRevealOrder": [
+    2,
+    6,
+    0,
+    8,
+    4,
+    3,
+    9,
+    1,
+    7,
+    5
+  ],
+  "hint": null,
+  "clue": [
+    {
+      "text": "Blushing",
+      "type": null
+    },
+    {
+      "text": "woman’s",
+      "type": null
+    },
+    {
+      "text": "engagement",
+      "type": null
+    },
+    {
+      "text": "jewellery",
+      "type": null
+    },
+    {
+      "text": "is",
+      "type": null
+    },
+    {
+      "text": "a",
+      "type": null
+    },
+    {
+      "text": "distraction",
+      "type": null
+    }
+  ],
+  "answer": "RED HERRING",
+  "puzzlePieces": {
+    "0": {
+      "answer": "R",
+      "isRevealed": false,
+      "input": ""
+    },
+    "1": {
+      "answer": "E",
+      "isRevealed": false,
+      "input": ""
+    },
+    "2": {
+      "answer": "D",
+      "isRevealed": false,
+      "input": ""
+    },
+    "3": {
+      "answer": "H",
+      "isRevealed": false,
+      "input": ""
+    },
+    "4": {
+      "answer": "E",
+      "isRevealed": false,
+      "input": ""
+    },
+    "5": {
+      "answer": "R",
+      "isRevealed": false,
+      "input": ""
+    },
+    "6": {
+      "answer": "R",
+      "isRevealed": false,
+      "input": ""
+    },
+    "7": {
+      "answer": "I",
+      "isRevealed": false,
+      "input": ""
+    },
+    "8": {
+      "answer": "N",
+      "isRevealed": false,
+      "input": ""
+    },
+    "9": {
+      "answer": "G",
+      "isRevealed": false,
+      "input": ""
+    }
+  },
+  "config": [
+    3,
+    7
+  ],
+  "par": 3,
+  "explainerVideo": "https://youtu.be/lyTFufyjQfQ",
+  "extraExplainerVideos": [
+    {
+      "videoUrl": "https://youtu.be/eFYCwZQ_7uU",
+      "thumbnail": "https://i.ytimg.com/vi/eFYCwZQ_7uU/maxresdefault.jpg",
+      "creator": null
+    },
+    {
+      "videoUrl": "https://youtu.be/tfG0lvq2I8I",
+      "thumbnail": "https://i.ytimg.com/vi/tfG0lvq2I8I/maxresdefault.jpg",
+      "creator": null
+    }
+  ],
+  "date": "2026-12-18",
+  "thumbnail": "https://i.ytimg.com/vi/lyTFufyjQfQ/maxresdefault.jpg",
+  "setterName": "Member: Dunc with Liam",
+  "hints": [
+    {
+      "text": "This clue's fodder is 'Blushing', 'woman's' and 'engagement jewellery'. We'll need to find substitutes for all three and join them to construct our answer.",
+      "type": "fodder",
+      "colour": "yellow",
+      "highlighting": [
+        [
+          0,
+          8
+        ],
+        [
+          9,
+          16
+        ],
+        [
+          17,
+          37
+        ]
+      ]
+    },
+    {
+      "text": "Our definition here is 'a distraction', and our answer will fit this description.",
+      "type": "definition",
+      "colour": "blue",
+      "highlighting": [
+        [
+          41,
+          54
+        ]
+      ]
+    }
+  ],
+  "parDetails": {
+    "averagePar": 1,
+    "solveCount": 107,
+    "anonSolverCount": 54,
+    "medianSolveTimeSeconds": null,
+    "solveTimeP33Seconds": null,
+    "solveTimeP67Seconds": null,
+    "solveTimeBands": null
+  },
+  "hasBonus": false
+}
