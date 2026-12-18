@@ -106,12 +106,20 @@
     {
       "videoUrl": "https://youtu.be/eFYCwZQ_7uU",
       "thumbnail": "https://i.ytimg.com/vi/eFYCwZQ_7uU/maxresdefault.jpg",
-      "creator": null
+      "creator": null,
+      "title": null,
+      "quote": null,
+      "isVertical": false,
+      "verticalThumbnail": null
     },
     {
       "videoUrl": "https://youtu.be/tfG0lvq2I8I",
       "thumbnail": "https://i.ytimg.com/vi/tfG0lvq2I8I/maxresdefault.jpg",
-      "creator": null
+      "creator": null,
+      "title": null,
+      "quote": null,
+      "isVertical": false,
+      "verticalThumbnail": null
     }
   ],
   "date": "2026-12-18",
@@ -151,8 +159,8 @@
   ],
   "parDetails": {
     "averagePar": 2,
-    "solveCount": 15457,
-    "anonSolverCount": 10381,
+    "solveCount": 39595,
+    "anonSolverCount": 26569,
     "medianSolveTimeSeconds": null,
     "solveTimeP33Seconds": null,
     "solveTimeP67Seconds": null,

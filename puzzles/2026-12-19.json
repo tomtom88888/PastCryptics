@@ -1,0 +1,168 @@
+{
+  "puzzleId": "88c76490-47c4-4190-9bb6-f372ae183f63",
+  "letterRevealOrder": [
+    1,
+    2,
+    0
+  ],
+  "hint": null,
+  "clue": [
+    {
+      "text": "“Jeez!”",
+      "type": null
+    },
+    {
+      "text": "exclaimed",
+      "type": null
+    },
+    {
+      "text": "after",
+      "type": null
+    },
+    {
+      "text": "spine",
+      "type": null
+    },
+    {
+      "text": "finally",
+      "type": null
+    },
+    {
+      "text": "cracked",
+      "type": null
+    },
+    {
+      "text": "in",
+      "type": null
+    },
+    {
+      "text": "morning",
+      "type": null
+    },
+    {
+      "text": "routine?",
+      "type": null
+    }
+  ],
+  "answer": "EGG",
+  "puzzlePieces": {
+    "0": {
+      "answer": "E",
+      "isRevealed": false,
+      "input": ""
+    },
+    "1": {
+      "answer": "G",
+      "isRevealed": false,
+      "input": ""
+    },
+    "2": {
+      "answer": "G",
+      "isRevealed": false,
+      "input": ""
+    }
+  },
+  "config": [
+    3
+  ],
+  "par": 2,
+  "explainerVideo": "https://youtu.be/1isL1DVrnMU",
+  "extraExplainerVideos": [
+    {
+      "videoUrl": "https://youtu.be/vEhs49S8aoM",
+      "thumbnail": "https://i.ytimg.com/vi/vEhs49S8aoM/maxresdefault.jpg",
+      "creator": null,
+      "title": null,
+      "quote": null,
+      "isVertical": false,
+      "verticalThumbnail": null
+    },
+    {
+      "videoUrl": "https://youtu.be/hPwJjBAhYN4",
+      "thumbnail": "https://i.ytimg.com/vi/hPwJjBAhYN4/maxresdefault.jpg",
+      "creator": "Angas",
+      "title": "Bonus clues wrap-up",
+      "quote": null,
+      "isVertical": false,
+      "verticalThumbnail": null
+    },
+    {
+      "videoUrl": "https://youtu.be/QjMjSYeyaJU",
+      "thumbnail": "https://i.ytimg.com/vi/QjMjSYeyaJU/maxresdefault.jpg",
+      "creator": null,
+      "title": null,
+      "quote": null,
+      "isVertical": false,
+      "verticalThumbnail": null
+    },
+    {
+      "videoUrl": "https://youtu.be/PSLQvXhPlw8",
+      "thumbnail": "https://i.ytimg.com/vi/PSLQvXhPlw8/maxresdefault.jpg",
+      "creator": null,
+      "title": null,
+      "quote": null,
+      "isVertical": false,
+      "verticalThumbnail": null
+    }
+  ],
+  "date": "2026-12-19",
+  "thumbnail": "https://i.ytimg.com/vi/1isL1DVrnMU/maxresdefault.jpg",
+  "setterName": "Member: Patrick K",
+  "hints": [
+    {
+      "text": "This clue's indicators are 'exclaimed', 'after' and 'finally'. One is a selection indicator naming the position of an important letter in a neighbouring word. Another is a homophone indicator guiding us to find a soundalike for some neighbouring fodder. There is also a repositioning indicator telling us the order in which to arrange our fodder.",
+      "type": "indicators",
+      "colour": "pink",
+      "highlighting": [
+        [
+          8,
+          17
+        ],
+        [
+          18,
+          23
+        ],
+        [
+          30,
+          37
+        ]
+      ]
+    },
+    {
+      "text": "This clue's fodder is 'Jeez' and 'spine'. We'll need to find a substitute for one of these and use it with the letters of the other (or some of them) to construct our answer, as guided by the clue's indicator(s).",
+      "type": "fodder",
+      "colour": "yellow",
+      "highlighting": [
+        [
+          1,
+          5
+        ],
+        [
+          24,
+          29
+        ]
+      ]
+    },
+    {
+      "text": "Our definition here is 'cracked in morning routine?', and our answer will fit this description, with the question mark signalling some grammatical looseness.",
+      "type": "definition",
+      "colour": "blue",
+      "highlighting": [
+        [
+          38,
+          65
+        ]
+      ]
+    }
+  ],
+  "parDetails": {
+    "averagePar": 1,
+    "solveCount": 132,
+    "anonSolverCount": 42,
+    "medianSolveTimeSeconds": null,
+    "solveTimeP33Seconds": null,
+    "solveTimeP67Seconds": null,
+    "solveTimeBands": null
+  },
+  "hasBonus": true
+}
