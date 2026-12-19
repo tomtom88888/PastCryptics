@@ -1,0 +1,147 @@
+{
+  "puzzleId": "b770341b-a4fe-45ef-8bc3-784e2cfab5a9",
+  "letterRevealOrder": [
+    0,
+    4,
+    2,
+    1,
+    5,
+    3
+  ],
+  "hint": null,
+  "clue": [
+    {
+      "text": "Silver",
+      "type": null
+    },
+    {
+      "text": "lining",
+      "type": null
+    },
+    {
+      "text": "of",
+      "type": null
+    },
+    {
+      "text": "Oedipus",
+      "type": null
+    },
+    {
+      "text": "complex?",
+      "type": null
+    },
+    {
+      "text": "No,",
+      "type": null
+    },
+    {
+      "text": "nothing",
+      "type": null
+    }
+  ],
+  "answer": "UPSIDE",
+  "puzzlePieces": {
+    "0": {
+      "answer": "U",
+      "isRevealed": false,
+      "input": ""
+    },
+    "1": {
+      "answer": "P",
+      "isRevealed": false,
+      "input": ""
+    },
+    "2": {
+      "answer": "S",
+      "isRevealed": false,
+      "input": ""
+    },
+    "3": {
+      "answer": "I",
+      "isRevealed": false,
+      "input": ""
+    },
+    "4": {
+      "answer": "D",
+      "isRevealed": false,
+      "input": ""
+    },
+    "5": {
+      "answer": "E",
+      "isRevealed": false,
+      "input": ""
+    }
+  },
+  "config": [
+    6
+  ],
+  "par": 2,
+  "explainerVideo": "https://youtu.be/gqAHFCYNZQo",
+  "extraExplainerVideos": [
+    {
+      "videoUrl": "https://youtu.be/Dhrh58hDcbY",
+      "thumbnail": "https://i.ytimg.com/vi/Dhrh58hDcbY/maxresdefault.jpg",
+      "creator": null,
+      "title": null,
+      "quote": null,
+      "isVertical": false,
+      "verticalThumbnail": null
+    }
+  ],
+  "date": "2026-12-20",
+  "thumbnail": "https://i.ytimg.com/vi/gqAHFCYNZQo/maxresdefault.jpg",
+  "setterName": "Member: Noah Eliot",
+  "hints": [
+    {
+      "text": "This clue's indicators are 'complex' and 'No'. One is a deletion indicator telling us to remove some fodder from other fodder. The other is an anagram indicator suggesting that the letters of a neighbouring word will become complicated, ending up in a new order.",
+      "type": "indicators",
+      "colour": "pink",
+      "highlighting": [
+        [
+          25,
+          32
+        ],
+        [
+          34,
+          36
+        ]
+      ]
+    },
+    {
+      "text": "This clue's fodder is 'Oedipus' and 'nothing'. We'll need to find a short substitute for one of these and use it with the letters of the other to construct our answer, as guided by the clue's indicator(s). 'Of' is simply a linking word.",
+      "type": "fodder",
+      "colour": "yellow",
+      "highlighting": [
+        [
+          17,
+          24
+        ],
+        [
+          38,
+          45
+        ]
+      ]
+    },
+    {
+      "text": "Our definition here is 'Silver lining', and our answer will be another word for that.",
+      "type": "definition",
+      "colour": "blue",
+      "highlighting": [
+        [
+          0,
+          13
+        ]
+      ]
+    }
+  ],
+  "parDetails": {
+    "averagePar": 2,
+    "solveCount": 86,
+    "anonSolverCount": 30,
+    "medianSolveTimeSeconds": null,
+    "solveTimeP33Seconds": null,
+    "solveTimeP67Seconds": null,
+    "solveTimeBands": null
+  },
+  "hasBonus": false
+}
