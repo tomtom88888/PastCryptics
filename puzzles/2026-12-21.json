@@ -107,7 +107,7 @@
   "setterName": "Member: jojo!",
   "hints": [
     {
-      "text": "This clue's indicators are 'inconclusive' and 'about'. One is a containing indicator telling us that some fodder will take other fodder within it. The other is a deletion indicator telling us to remove part of a neighbouring word, so it is left unfinished.",
+      "text": "This clue's indicators are 'inconclusive' and 'about'. One is a containing indicator telling us that some fodder will take other fodder within it. The other is a deletion indicator telling us that a neighbouring word will lose its final letter.",
       "type": "indicators",
       "colour": "pink",
       "highlighting": [
@@ -122,7 +122,7 @@
       ]
     },
     {
-      "text": "This clue's fodder is 'study', 'mass', 'power', and 'energy'. We'll need to find substitutes for three of these and use them to construct our answer, as guided by the clue's indicator(s).",
+      "text": "This clue's fodder is 'study', 'mass', 'power' and 'energy'. We'll need to find substitutes for three of these and use them with the letters of the other to construct our answer, as guided by the clue's indicator(s).",
       "type": "fodder",
       "colour": "yellow",
       "highlighting": [
@@ -157,9 +157,9 @@
     }
   ],
   "parDetails": {
-    "averagePar": 1,
-    "solveCount": 107,
-    "anonSolverCount": 32,
+    "averagePar": 2,
+    "solveCount": 5092,
+    "anonSolverCount": 2289,
     "medianSolveTimeSeconds": null,
     "solveTimeP33Seconds": null,
     "solveTimeP67Seconds": null,
