@@ -1,0 +1,169 @@
+{
+  "puzzleId": "e33b2cd7-bec2-4dab-a0c9-894e1b2331f8",
+  "letterRevealOrder": [
+    3,
+    1,
+    5,
+    2,
+    4,
+    0,
+    6
+  ],
+  "hint": null,
+  "clue": [
+    {
+      "text": "Perplexed",
+      "type": null
+    },
+    {
+      "text": "by",
+      "type": null
+    },
+    {
+      "text": "inconclusive",
+      "type": null
+    },
+    {
+      "text": "study",
+      "type": null
+    },
+    {
+      "text": "about",
+      "type": null
+    },
+    {
+      "text": "mass,",
+      "type": null
+    },
+    {
+      "text": "power,",
+      "type": null
+    },
+    {
+      "text": "and",
+      "type": null
+    },
+    {
+      "text": "energy",
+      "type": null
+    }
+  ],
+  "answer": "STUMPED",
+  "puzzlePieces": {
+    "0": {
+      "answer": "S",
+      "isRevealed": false,
+      "input": ""
+    },
+    "1": {
+      "answer": "T",
+      "isRevealed": false,
+      "input": ""
+    },
+    "2": {
+      "answer": "U",
+      "isRevealed": false,
+      "input": ""
+    },
+    "3": {
+      "answer": "M",
+      "isRevealed": false,
+      "input": ""
+    },
+    "4": {
+      "answer": "P",
+      "isRevealed": false,
+      "input": ""
+    },
+    "5": {
+      "answer": "E",
+      "isRevealed": false,
+      "input": ""
+    },
+    "6": {
+      "answer": "D",
+      "isRevealed": false,
+      "input": ""
+    }
+  },
+  "config": [
+    7
+  ],
+  "par": 3,
+  "explainerVideo": "https://youtu.be/cqP6Kr4dwqo",
+  "extraExplainerVideos": [
+    {
+      "videoUrl": "https://youtu.be/FFlQwXOqsn0",
+      "thumbnail": "https://i.ytimg.com/vi/FFlQwXOqsn0/maxresdefault.jpg",
+      "creator": null,
+      "title": null,
+      "quote": null,
+      "isVertical": false,
+      "verticalThumbnail": null
+    }
+  ],
+  "date": "2026-12-21",
+  "thumbnail": "https://i.ytimg.com/vi/cqP6Kr4dwqo/maxresdefault.jpg",
+  "setterName": "Member: jojo!",
+  "hints": [
+    {
+      "text": "This clue's indicators are 'inconclusive' and 'about'. One is a containing indicator telling us that some fodder will take other fodder within it. The other is a deletion indicator telling us to remove part of a neighbouring word, so it is left unfinished.",
+      "type": "indicators",
+      "colour": "pink",
+      "highlighting": [
+        [
+          13,
+          25
+        ],
+        [
+          32,
+          37
+        ]
+      ]
+    },
+    {
+      "text": "This clue's fodder is 'study', 'mass', 'power', and 'energy'. We'll need to find substitutes for three of these and use them to construct our answer, as guided by the clue's indicator(s).",
+      "type": "fodder",
+      "colour": "yellow",
+      "highlighting": [
+        [
+          26,
+          31
+        ],
+        [
+          38,
+          42
+        ],
+        [
+          44,
+          49
+        ],
+        [
+          55,
+          61
+        ]
+      ]
+    },
+    {
+      "text": "Our definition here is 'Perplexed', and our answer will be another word for that.",
+      "type": "definition",
+      "colour": "blue",
+      "highlighting": [
+        [
+          0,
+          9
+        ]
+      ]
+    }
+  ],
+  "parDetails": {
+    "averagePar": 1,
+    "solveCount": 107,
+    "anonSolverCount": 32,
+    "medianSolveTimeSeconds": null,
+    "solveTimeP33Seconds": null,
+    "solveTimeP67Seconds": null,
+    "solveTimeBands": null
+  },
+  "hasBonus": false
+}
