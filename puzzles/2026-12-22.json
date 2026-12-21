@@ -1,0 +1,157 @@
+{
+  "puzzleId": "aa98447d-b3f0-4e91-8d7c-c57080068e96",
+  "letterRevealOrder": [
+    3,
+    1,
+    4,
+    0,
+    2
+  ],
+  "hint": null,
+  "clue": [
+    {
+      "text": "Homie",
+      "type": null
+    },
+    {
+      "text": "on",
+      "type": null
+    },
+    {
+      "text": "the",
+      "type": null
+    },
+    {
+      "text": "west",
+      "type": null
+    },
+    {
+      "text": "side",
+      "type": null
+    },
+    {
+      "text": "texted",
+      "type": null
+    },
+    {
+      "text": "you",
+      "type": null
+    },
+    {
+      "text": "“What’s",
+      "type": null
+    },
+    {
+      "text": "up,",
+      "type": null
+    },
+    {
+      "text": "dog?”",
+      "type": null
+    }
+  ],
+  "answer": "HUSKY",
+  "puzzlePieces": {
+    "0": {
+      "answer": "H",
+      "isRevealed": false,
+      "input": ""
+    },
+    "1": {
+      "answer": "U",
+      "isRevealed": false,
+      "input": ""
+    },
+    "2": {
+      "answer": "S",
+      "isRevealed": false,
+      "input": ""
+    },
+    "3": {
+      "answer": "K",
+      "isRevealed": false,
+      "input": ""
+    },
+    "4": {
+      "answer": "Y",
+      "isRevealed": false,
+      "input": ""
+    }
+  },
+  "config": [
+    5
+  ],
+  "par": 2,
+  "explainerVideo": "https://youtu.be/hWLIRnXXehQ",
+  "extraExplainerVideos": [
+    {
+      "videoUrl": "https://youtu.be/nW3r0SOz9Nc",
+      "thumbnail": "https://i.ytimg.com/vi/nW3r0SOz9Nc/maxresdefault.jpg",
+      "creator": null,
+      "title": null,
+      "quote": null,
+      "isVertical": false,
+      "verticalThumbnail": null
+    }
+  ],
+  "date": "2026-12-22",
+  "thumbnail": "https://i.ytimg.com/vi/hWLIRnXXehQ/maxresdefault.jpg",
+  "setterName": "Member: LCameron and Liam",
+  "hints": [
+    {
+      "text": "This clue's indicators are 'on the west side' and 'texted'. One is a selection indicator naming the position of an important letter in a neighbouring word. The other is a guided substitution indicator telling us the context in which to find substitutes for some neighbouring fodder.",
+      "type": "indicators",
+      "colour": "pink",
+      "highlighting": [
+        [
+          6,
+          22
+        ],
+        [
+          23,
+          29
+        ]
+      ]
+    },
+    {
+      "text": "This clue's fodder is 'Homie', 'you', and 'What’s up'. We'll need to find substitutes for two of these and use them with the letters of the other (or some of them) to construct our answer, as guided by the clue's indicator(s).",
+      "type": "fodder",
+      "colour": "yellow",
+      "highlighting": [
+        [
+          0,
+          5
+        ],
+        [
+          30,
+          33
+        ],
+        [
+          35,
+          44
+        ]
+      ]
+    },
+    {
+      "text": "Our definition here is 'dog', and our answer will be an example of that.",
+      "type": "definition",
+      "colour": "blue",
+      "highlighting": [
+        [
+          46,
+          49
+        ]
+      ]
+    }
+  ],
+  "parDetails": {
+    "averagePar": 3,
+    "solveCount": 572,
+    "anonSolverCount": 156,
+    "medianSolveTimeSeconds": null,
+    "solveTimeP33Seconds": null,
+    "solveTimeP67Seconds": null,
+    "solveTimeBands": null
+  },
+  "hasBonus": false
+}

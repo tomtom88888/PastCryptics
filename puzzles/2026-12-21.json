@@ -100,15 +100,6 @@
       "quote": null,
       "isVertical": false,
       "verticalThumbnail": null
-    },
-    {
-      "videoUrl": "https://youtube.com/shorts/BTl74bp_h4E?feature=share",
-      "thumbnail": "https://i.ytimg.com/vi/BTl74bp_h4E/maxresdefault.jpg",
-      "creator": "Katie",
-      "title": "Katie solves it",
-      "quote": "Go with your gut!!!",
-      "isVertical": true,
-      "verticalThumbnail": "https://i.ytimg.com/vi/BTl74bp_h4E/oar2.jpg"
     }
   ],
   "date": "2026-12-21",
@@ -167,8 +158,8 @@
   ],
   "parDetails": {
     "averagePar": 2,
-    "solveCount": 17143,
-    "anonSolverCount": 10963,
+    "solveCount": 52006,
+    "anonSolverCount": 35309,
     "medianSolveTimeSeconds": null,
     "solveTimeP33Seconds": null,
     "solveTimeP67Seconds": null,
