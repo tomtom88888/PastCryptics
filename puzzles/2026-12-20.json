@@ -81,11 +81,29 @@
     {
       "videoUrl": "https://youtu.be/Dhrh58hDcbY",
       "thumbnail": "https://i.ytimg.com/vi/Dhrh58hDcbY/maxresdefault.jpg",
-      "creator": null,
-      "title": null,
+      "creator": "Angas",
+      "title": "The Editor Solves",
       "quote": null,
       "isVertical": false,
       "verticalThumbnail": null
+    },
+    {
+      "videoUrl": "https://youtube.com/shorts/UMVVGXrZVhg?is=PB4RZzl9vGfDVrke",
+      "thumbnail": "https://i.ytimg.com/vi/UMVVGXrZVhg/maxresdefault.jpg",
+      "creator": "Mikayla",
+      "title": "Mikayla solves it",
+      "quote": null,
+      "isVertical": true,
+      "verticalThumbnail": "https://i.ytimg.com/vi/UMVVGXrZVhg/oar2.jpg"
+    },
+    {
+      "videoUrl": "https://youtube.com/shorts/cMD4LclJ60Q?feature=share",
+      "thumbnail": "https://i.ytimg.com/vi/cMD4LclJ60Q/maxresdefault.jpg",
+      "creator": "Katie",
+      "title": "Katie solves it",
+      "quote": null,
+      "isVertical": true,
+      "verticalThumbnail": "https://i.ytimg.com/vi/cMD4LclJ60Q/oar2.jpg"
     }
   ],
   "date": "2026-12-20",
@@ -136,8 +154,8 @@
   ],
   "parDetails": {
     "averagePar": 2,
-    "solveCount": 62279,
-    "anonSolverCount": 43950,
+    "solveCount": 75030,
+    "anonSolverCount": 57541,
     "medianSolveTimeSeconds": null,
     "solveTimeP33Seconds": null,
     "solveTimeP67Seconds": null,
