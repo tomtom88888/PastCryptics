@@ -1,0 +1,199 @@
+{
+  "puzzleId": "78868a89-11c1-444b-9a15-68b06a41afd5",
+  "letterRevealOrder": [
+    2,
+    6,
+    4,
+    0,
+    5,
+    3,
+    7,
+    1
+  ],
+  "hint": null,
+  "clue": [
+    {
+      "text": "Turtle",
+      "type": null
+    },
+    {
+      "text": "dove",
+      "type": null
+    },
+    {
+      "text": "heads",
+      "type": null
+    },
+    {
+      "text": "away,",
+      "type": null
+    },
+    {
+      "text": "flying",
+      "type": null
+    },
+    {
+      "text": "to",
+      "type": null
+    },
+    {
+      "text": "the",
+      "type": null
+    },
+    {
+      "text": "one",
+      "type": null
+    },
+    {
+      "text": "who",
+      "type": null
+    },
+    {
+      "text": "sent",
+      "type": null
+    },
+    {
+      "text": "it?",
+      "type": null
+    }
+  ],
+  "answer": "TRUE LOVE",
+  "puzzlePieces": {
+    "0": {
+      "answer": "T",
+      "isRevealed": false,
+      "input": ""
+    },
+    "1": {
+      "answer": "R",
+      "isRevealed": false,
+      "input": ""
+    },
+    "2": {
+      "answer": "U",
+      "isRevealed": false,
+      "input": ""
+    },
+    "3": {
+      "answer": "E",
+      "isRevealed": false,
+      "input": ""
+    },
+    "4": {
+      "answer": "L",
+      "isRevealed": false,
+      "input": ""
+    },
+    "5": {
+      "answer": "O",
+      "isRevealed": false,
+      "input": ""
+    },
+    "6": {
+      "answer": "V",
+      "isRevealed": false,
+      "input": ""
+    },
+    "7": {
+      "answer": "E",
+      "isRevealed": false,
+      "input": ""
+    }
+  },
+  "config": [
+    4,
+    4
+  ],
+  "par": 3,
+  "explainerVideo": "https://youtu.be/-kfPYt6R0Wo",
+  "extraExplainerVideos": [
+    {
+      "videoUrl": "https://youtu.be/3TK3nO2CK1s",
+      "thumbnail": "https://i.ytimg.com/vi/3TK3nO2CK1s/maxresdefault.jpg",
+      "creator": null,
+      "title": null,
+      "quote": null,
+      "isVertical": false,
+      "verticalThumbnail": null
+    },
+    {
+      "videoUrl": "https://youtu.be/SZT_akE7s3w",
+      "thumbnail": "https://i.ytimg.com/vi/SZT_akE7s3w/maxresdefault.jpg",
+      "creator": "Angas",
+      "title": "Bonus clues wrap-up",
+      "quote": null,
+      "isVertical": false,
+      "verticalThumbnail": null
+    },
+    {
+      "videoUrl": "https://youtu.be/DiW2Wit1Drw",
+      "thumbnail": "https://i.ytimg.com/vi/DiW2Wit1Drw/maxresdefault.jpg",
+      "creator": null,
+      "title": null,
+      "quote": null,
+      "isVertical": false,
+      "verticalThumbnail": null
+    },
+    {
+      "videoUrl": "https://youtu.be/ROqYndKWv2I",
+      "thumbnail": "https://i.ytimg.com/vi/ROqYndKWv2I/maxresdefault.jpg",
+      "creator": null,
+      "title": null,
+      "quote": null,
+      "isVertical": false,
+      "verticalThumbnail": null
+    }
+  ],
+  "date": "2026-12-24",
+  "thumbnail": "https://i.ytimg.com/vi/-kfPYt6R0Wo/maxresdefault.jpg",
+  "setterName": "Members: James and Ollie",
+  "hints": [
+    {
+      "text": "This clue's indicators are 'heads away,' and 'flying'. One is a deletion indicator telling us to remove some fodder from other fodder, with 'heads' giving a gentle nod to specific letters. The other is an anagram indicator suggesting that some letters will be sent flying, with their order rearranged into a new order.",
+      "type": "indicators",
+      "colour": "pink",
+      "highlighting": [
+        [
+          12,
+          23
+        ],
+        [
+          24,
+          30
+        ]
+      ]
+    },
+    {
+      "text": "This clue's fodder is 'Turtle dove'. We'll use these letters to construct our answer, as guided by the clue's indicator(s).",
+      "type": "fodder",
+      "colour": "yellow",
+      "highlighting": [
+        [
+          0,
+          11
+        ]
+      ]
+    },
+    {
+      "text": "Our definition here is 'to the one who sent it?', and our answer will fit this description, with the question mark suggesting a playful reading.",
+      "type": "definition",
+      "colour": "blue",
+      "highlighting": [
+        [
+          31,
+          54
+        ]
+      ]
+    }
+  ],
+  "parDetails": {
+    "averagePar": 1,
+    "solveCount": 515,
+    "anonSolverCount": 80,
+    "medianSolveTimeSeconds": null,
+    "solveTimeP33Seconds": null,
+    "solveTimeP67Seconds": null,
+    "solveTimeBands": null
+  },
+  "hasBonus": true
+}
