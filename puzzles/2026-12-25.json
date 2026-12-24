@@ -1,0 +1,128 @@
+{
+  "puzzleId": "085b074e-785a-4879-bc54-378596cbc0ca",
+  "letterRevealOrder": [
+    0,
+    2,
+    1,
+    3
+  ],
+  "hint": null,
+  "clue": [
+    {
+      "text": "Present",
+      "type": null
+    },
+    {
+      "text": "eaten",
+      "type": null
+    },
+    {
+      "text": "by",
+      "type": null
+    },
+    {
+      "text": "the",
+      "type": null
+    },
+    {
+      "text": "reindeer",
+      "type": null
+    }
+  ],
+  "answer": "HERE",
+  "puzzlePieces": {
+    "0": {
+      "answer": "H",
+      "isRevealed": false,
+      "input": ""
+    },
+    "1": {
+      "answer": "E",
+      "isRevealed": false,
+      "input": ""
+    },
+    "2": {
+      "answer": "R",
+      "isRevealed": false,
+      "input": ""
+    },
+    "3": {
+      "answer": "E",
+      "isRevealed": false,
+      "input": ""
+    }
+  },
+  "config": [
+    4
+  ],
+  "par": 2,
+  "explainerVideo": "https://youtu.be/0eo2GGTADVQ",
+  "extraExplainerVideos": [
+    {
+      "videoUrl": "https://youtu.be/T7Hl05m3-bg",
+      "thumbnail": "https://i.ytimg.com/vi/T7Hl05m3-bg/maxresdefault.jpg",
+      "creator": null,
+      "title": null,
+      "quote": null,
+      "isVertical": false,
+      "verticalThumbnail": null
+    },
+    {
+      "videoUrl": "https://youtu.be/i_jVC5uew7g",
+      "thumbnail": "https://i.ytimg.com/vi/i_jVC5uew7g/maxresdefault.jpg",
+      "creator": "Angas & Liam Weekly Wrap",
+      "title": "Angas & Liam Weekly Wrap",
+      "quote": null,
+      "isVertical": false,
+      "verticalThumbnail": null
+    }
+  ],
+  "date": "2026-12-25",
+  "thumbnail": "https://i.ytimg.com/vi/0eo2GGTADVQ/maxresdefault.jpg",
+  "setterName": "Member: Kimi Cabrera with Liam",
+  "hints": [
+    {
+      "text": "This clue's indicator is 'eaten by' and it's a hidden indicator guiding us to find our answer consumed by some neighbouring fodder.",
+      "type": "indicators",
+      "colour": "pink",
+      "highlighting": [
+        [
+          8,
+          16
+        ]
+      ]
+    },
+    {
+      "text": "This clue's fodder is 'the reindeer'. We'll use these letters (or some of them) to construct our answer, as guided by the clue's indicator(s).",
+      "type": "fodder",
+      "colour": "yellow",
+      "highlighting": [
+        [
+          17,
+          29
+        ]
+      ]
+    },
+    {
+      "text": "Our definition here is 'Present', and our answer will be another word for that.",
+      "type": "definition",
+      "colour": "blue",
+      "highlighting": [
+        [
+          0,
+          7
+        ]
+      ]
+    }
+  ],
+  "parDetails": {
+    "averagePar": 1,
+    "solveCount": 530,
+    "anonSolverCount": 44,
+    "medianSolveTimeSeconds": null,
+    "solveTimeP33Seconds": null,
+    "solveTimeP67Seconds": null,
+    "solveTimeBands": null
+  },
+  "hasBonus": false
+}
