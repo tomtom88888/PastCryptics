@@ -1,0 +1,135 @@
+{
+  "puzzleId": "b5007346-fb10-4c0c-a2fb-ec3e6df8963d",
+  "letterRevealOrder": [
+    0,
+    2,
+    4,
+    5,
+    3,
+    1
+  ],
+  "hint": null,
+  "clue": [
+    {
+      "text": "How",
+      "type": null
+    },
+    {
+      "text": "to",
+      "type": null
+    },
+    {
+      "text": "gain",
+      "type": null
+    },
+    {
+      "text": "everyone's",
+      "type": null
+    },
+    {
+      "text": "respect",
+      "type": null
+    }
+  ],
+  "answer": "HALLOW",
+  "puzzlePieces": {
+    "0": {
+      "answer": "H",
+      "isRevealed": false,
+      "input": ""
+    },
+    "1": {
+      "answer": "A",
+      "isRevealed": false,
+      "input": ""
+    },
+    "2": {
+      "answer": "L",
+      "isRevealed": false,
+      "input": ""
+    },
+    "3": {
+      "answer": "L",
+      "isRevealed": false,
+      "input": ""
+    },
+    "4": {
+      "answer": "O",
+      "isRevealed": false,
+      "input": ""
+    },
+    "5": {
+      "answer": "W",
+      "isRevealed": false,
+      "input": ""
+    }
+  },
+  "config": [
+    6
+  ],
+  "par": 2,
+  "explainerVideo": "https://youtu.be/FImSS-odXVo",
+  "extraExplainerVideos": [
+    {
+      "videoUrl": "https://youtu.be/RSE2mvBrqrA",
+      "thumbnail": "https://i.ytimg.com/vi/RSE2mvBrqrA/maxresdefault.jpg",
+      "creator": null,
+      "title": null,
+      "quote": null,
+      "isVertical": false,
+      "verticalThumbnail": null
+    }
+  ],
+  "date": "2026-12-26",
+  "thumbnail": "https://i.ytimg.com/vi/FImSS-odXVo/maxresdefault.jpg",
+  "setterName": "Member: Rusty Lee",
+  "hints": [
+    {
+      "text": "This clue's indicator is 'to gain', and it's a containing indicator telling us that some fodder will acquire other fodder within it.",
+      "type": "indicators",
+      "colour": "pink",
+      "highlighting": [
+        [
+          4,
+          11
+        ]
+      ]
+    },
+    {
+      "text": "This clue's fodder is 'How' and 'everyone'. We'll need to find a substitute for one of these and use it with the letters of the other to construct our answer, as guided by the clue's indicator(s).",
+      "type": "fodder",
+      "colour": "yellow",
+      "highlighting": [
+        [
+          0,
+          3
+        ],
+        [
+          12,
+          20
+        ]
+      ]
+    },
+    {
+      "text": "Our definition here is 'respect', and our answer will be another word for that.",
+      "type": "definition",
+      "colour": "blue",
+      "highlighting": [
+        [
+          23,
+          31
+        ]
+      ]
+    }
+  ],
+  "parDetails": {
+    "averagePar": 2,
+    "solveCount": 375,
+    "anonSolverCount": 38,
+    "medianSolveTimeSeconds": null,
+    "solveTimeP33Seconds": null,
+    "solveTimeP67Seconds": null,
+    "solveTimeBands": null
+  },
+  "hasBonus": false
+}
