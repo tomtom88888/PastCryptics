@@ -1,0 +1,137 @@
+{
+  "puzzleId": "7a447332-2341-4dba-999b-05d003f414b4",
+  "letterRevealOrder": [
+    2,
+    4,
+    0,
+    1,
+    3
+  ],
+  "hint": null,
+  "clue": [
+    {
+      "text": "Bum",
+      "type": null
+    },
+    {
+      "text": "cracks",
+      "type": null
+    },
+    {
+      "text": "extremely",
+      "type": null
+    },
+    {
+      "text": "soapy",
+      "type": null
+    },
+    {
+      "text": "and",
+      "type": null
+    },
+    {
+      "text": "fresh",
+      "type": null
+    }
+  ],
+  "answer": "SASSY",
+  "puzzlePieces": {
+    "0": {
+      "answer": "S",
+      "isRevealed": false,
+      "input": ""
+    },
+    "1": {
+      "answer": "A",
+      "isRevealed": false,
+      "input": ""
+    },
+    "2": {
+      "answer": "S",
+      "isRevealed": false,
+      "input": ""
+    },
+    "3": {
+      "answer": "S",
+      "isRevealed": false,
+      "input": ""
+    },
+    "4": {
+      "answer": "Y",
+      "isRevealed": false,
+      "input": ""
+    }
+  },
+  "config": [
+    5
+  ],
+  "par": 2,
+  "explainerVideo": "https://youtu.be/VRetXjt1ijM",
+  "extraExplainerVideos": [
+    {
+      "videoUrl": "https://youtu.be/5LDPRtzGacA",
+      "thumbnail": "https://i.ytimg.com/vi/5LDPRtzGacA/maxresdefault.jpg",
+      "creator": null,
+      "title": null,
+      "quote": null,
+      "isVertical": false,
+      "verticalThumbnail": null
+    }
+  ],
+  "date": "2026-12-27",
+  "thumbnail": "https://i.ytimg.com/vi/VRetXjt1ijM/maxresdefault.jpg",
+  "setterName": "Member: Abdul K",
+  "hints": [
+    {
+      "text": "This clue's indicators are 'cracks' and 'extremely'. One is a selection indicator naming the positions of important letters in a neighbouring word. The other is a containing indicator telling us that some fodder will break into other fodder.",
+      "type": "indicators",
+      "colour": "pink",
+      "highlighting": [
+        [
+          4,
+          10
+        ],
+        [
+          11,
+          20
+        ]
+      ]
+    },
+    {
+      "text": "This clue's fodder is 'Bum' and 'soapy'. We'll need to find a substitute for one of these and use it with the letters of the other (or some of them) to construct our answer, as guided by the clue's indicator(s).",
+      "type": "fodder",
+      "colour": "yellow",
+      "highlighting": [
+        [
+          0,
+          3
+        ],
+        [
+          21,
+          26
+        ]
+      ]
+    },
+    {
+      "text": "Our definition here is 'fresh', and our answer will be another word for that.",
+      "type": "definition",
+      "colour": "blue",
+      "highlighting": [
+        [
+          31,
+          36
+        ]
+      ]
+    }
+  ],
+  "parDetails": {
+    "averagePar": 3,
+    "solveCount": 99,
+    "anonSolverCount": 33,
+    "medianSolveTimeSeconds": null,
+    "solveTimeP33Seconds": null,
+    "solveTimeP67Seconds": null,
+    "solveTimeBands": null
+  },
+  "hasBonus": false
+}
