@@ -1,0 +1,165 @@
+{
+  "puzzleId": "03199a84-ff33-4786-8caf-9547222a88fe",
+  "letterRevealOrder": [
+    4,
+    0,
+    2,
+    6,
+    3,
+    5,
+    1
+  ],
+  "hint": null,
+  "clue": [
+    {
+      "text": "Private",
+      "type": null
+    },
+    {
+      "text": "investigator",
+      "type": null
+    },
+    {
+      "text": "vanishes",
+      "type": null
+    },
+    {
+      "text": "while",
+      "type": null
+    },
+    {
+      "text": "tampering",
+      "type": null
+    },
+    {
+      "text": "with",
+      "type": null
+    },
+    {
+      "text": "empirical",
+      "type": null
+    },
+    {
+      "text": "evidence",
+      "type": null
+    },
+    {
+      "text": "for",
+      "type": null
+    },
+    {
+      "text": "God?",
+      "type": null
+    }
+  ],
+  "answer": "MIRACLE",
+  "puzzlePieces": {
+    "0": {
+      "answer": "M",
+      "isRevealed": false,
+      "input": ""
+    },
+    "1": {
+      "answer": "I",
+      "isRevealed": false,
+      "input": ""
+    },
+    "2": {
+      "answer": "R",
+      "isRevealed": false,
+      "input": ""
+    },
+    "3": {
+      "answer": "A",
+      "isRevealed": false,
+      "input": ""
+    },
+    "4": {
+      "answer": "C",
+      "isRevealed": false,
+      "input": ""
+    },
+    "5": {
+      "answer": "L",
+      "isRevealed": false,
+      "input": ""
+    },
+    "6": {
+      "answer": "E",
+      "isRevealed": false,
+      "input": ""
+    }
+  },
+  "config": [
+    7
+  ],
+  "par": 3,
+  "explainerVideo": "https://youtu.be/Vlqrt99PA-U",
+  "extraExplainerVideos": [
+    {
+      "videoUrl": "https://youtu.be/WSt2PbBk_Ek",
+      "thumbnail": "https://i.ytimg.com/vi/WSt2PbBk_Ek/maxresdefault.jpg",
+      "creator": null,
+      "title": null,
+      "quote": null,
+      "isVertical": false,
+      "verticalThumbnail": null
+    }
+  ],
+  "date": "2026-12-28",
+  "thumbnail": "https://i.ytimg.com/vi/Vlqrt99PA-U/maxresdefault.jpg",
+  "setterName": "Member: Noah Eliot with Liam",
+  "hints": [
+    {
+      "text": "This clue's indicators are 'vanishes' and 'while tampering with'. One is an anagram indicator suggesting that the letters of a neighbouring word will be interfered with and rearranged into a new order. The other is a deletion indicator telling us that some fodder will disappear from other fodder.",
+      "type": "indicators",
+      "colour": "pink",
+      "highlighting": [
+        [
+          21,
+          29
+        ],
+        [
+          30,
+          50
+        ]
+      ]
+    },
+    {
+      "text": "This clue's fodder is 'Private investigator' and 'empirical'. We'll need to find a substitute for one of these and use it with the letters of the other to construct our answer, as guided by the clue's indicator(s).",
+      "type": "fodder",
+      "colour": "yellow",
+      "highlighting": [
+        [
+          0,
+          20
+        ],
+        [
+          51,
+          60
+        ]
+      ]
+    },
+    {
+      "text": "Our definition here is 'evidence for God?', and our answer will fit this description.",
+      "type": "definition",
+      "colour": "blue",
+      "highlighting": [
+        [
+          61,
+          78
+        ]
+      ]
+    }
+  ],
+  "parDetails": {
+    "averagePar": 1,
+    "solveCount": 330,
+    "anonSolverCount": 33,
+    "medianSolveTimeSeconds": null,
+    "solveTimeP33Seconds": null,
+    "solveTimeP67Seconds": null,
+    "solveTimeBands": null
+  },
+  "hasBonus": false
+}
