@@ -1,0 +1,104 @@
+{
+  "puzzleId": "17183021-fd86-4406-87c6-f567709335d8",
+  "letterRevealOrder": [
+    0,
+    2,
+    3,
+    1
+  ],
+  "hint": null,
+  "clue": [
+    {
+      "text": "Pb&j",
+      "type": null
+    },
+    {
+      "text": "for",
+      "type": null
+    },
+    {
+      "text": "junior,",
+      "type": null
+    },
+    {
+      "text": "maybe?",
+      "type": null
+    }
+  ],
+  "answer": "LEAD",
+  "puzzlePieces": {
+    "0": {
+      "answer": "L",
+      "isRevealed": false,
+      "input": ""
+    },
+    "1": {
+      "answer": "E",
+      "isRevealed": false,
+      "input": ""
+    },
+    "2": {
+      "answer": "A",
+      "isRevealed": false,
+      "input": ""
+    },
+    "3": {
+      "answer": "D",
+      "isRevealed": false,
+      "input": ""
+    }
+  },
+  "config": [
+    4
+  ],
+  "par": 2,
+  "explainerVideo": "https://youtu.be/zp3DNu1wJGE",
+  "extraExplainerVideos": [
+    {
+      "videoUrl": "https://youtu.be/AgnBCZxP0rw",
+      "thumbnail": "https://i.ytimg.com/vi/AgnBCZxP0rw/maxresdefault.jpg",
+      "creator": null,
+      "title": null,
+      "quote": null,
+      "isVertical": false,
+      "verticalThumbnail": null
+    }
+  ],
+  "date": "2026-12-29",
+  "thumbnail": "https://i.ytimg.com/vi/zp3DNu1wJGE/maxresdefault.jpg",
+  "setterName": "Member: Everett",
+  "hints": [
+    {
+      "text": "This clue is a double definition: two definitions to the same answer and no wordplay. Our first definition is 'Pb'. Our answer will be another word for that, while also matching the other definition.",
+      "type": "definition 1",
+      "colour": "blue",
+      "highlighting": [
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "text": "This clue is a double definition: two definitions to the same answer and no wordplay. Our second definition is 'j for junior, maybe'. Our answer will fit this description, while also matching the other definition.",
+      "type": "definition 2",
+      "colour": "blue",
+      "highlighting": [
+        [
+          3,
+          23
+        ]
+      ]
+    }
+  ],
+  "parDetails": {
+    "averagePar": 2,
+    "solveCount": 5808,
+    "anonSolverCount": 3244,
+    "medianSolveTimeSeconds": null,
+    "solveTimeP33Seconds": null,
+    "solveTimeP67Seconds": null,
+    "solveTimeBands": null
+  },
+  "hasBonus": false
+}
