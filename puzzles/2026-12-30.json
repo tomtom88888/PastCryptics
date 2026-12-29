@@ -1,0 +1,157 @@
+{
+  "puzzleId": "11875b8d-22ef-493d-8e52-72b2a68fce9c",
+  "letterRevealOrder": [
+    1,
+    3,
+    4,
+    0,
+    2
+  ],
+  "hint": null,
+  "clue": [
+    {
+      "text": "Schoolboy",
+      "type": null
+    },
+    {
+      "text": "gets",
+      "type": null
+    },
+    {
+      "text": "the",
+      "type": null
+    },
+    {
+      "text": "stuffing",
+      "type": null
+    },
+    {
+      "text": "knocked",
+      "type": null
+    },
+    {
+      "text": "out",
+      "type": null
+    },
+    {
+      "text": "of",
+      "type": null
+    },
+    {
+      "text": "him",
+      "type": null
+    },
+    {
+      "text": "boxing",
+      "type": null
+    },
+    {
+      "text": "heavyweight",
+      "type": null
+    },
+    {
+      "text": "Rocky?",
+      "type": null
+    }
+  ],
+  "answer": "STONY",
+  "puzzlePieces": {
+    "0": {
+      "answer": "S",
+      "isRevealed": false,
+      "input": ""
+    },
+    "1": {
+      "answer": "T",
+      "isRevealed": false,
+      "input": ""
+    },
+    "2": {
+      "answer": "O",
+      "isRevealed": false,
+      "input": ""
+    },
+    "3": {
+      "answer": "N",
+      "isRevealed": false,
+      "input": ""
+    },
+    "4": {
+      "answer": "Y",
+      "isRevealed": false,
+      "input": ""
+    }
+  },
+  "config": [
+    5
+  ],
+  "par": 2,
+  "explainerVideo": "https://youtu.be/vOXYxrxrw_4",
+  "extraExplainerVideos": [
+    {
+      "videoUrl": "https://youtu.be/VIjsVCReK4w",
+      "thumbnail": "https://i.ytimg.com/vi/VIjsVCReK4w/maxresdefault.jpg",
+      "creator": null,
+      "title": null,
+      "quote": null,
+      "isVertical": false,
+      "verticalThumbnail": null
+    }
+  ],
+  "date": "2026-12-30",
+  "thumbnail": "https://i.ytimg.com/vi/vOXYxrxrw_4/maxresdefault.jpg",
+  "setterName": "Members: James and Ollie",
+  "hints": [
+    {
+      "text": "This clue's indicators are 'gets the stuffing knocked out of him' and 'boxing'. One is a containing indicator telling us that some fodder will enclose other fodder. The other is a deletion indicator telling us that a neighbouring word's inner letters will be eliminated, with 'him' helping us identify which word.",
+      "type": "indicators",
+      "colour": "pink",
+      "highlighting": [
+        [
+          10,
+          46
+        ],
+        [
+          47,
+          53
+        ]
+      ]
+    },
+    {
+      "text": "This clue's fodder is 'Schoolboy' and 'heavyweight'. We'll need to find a substitute for one of these and use it with the letters of the other (or some of them) to construct our answer, as guided by the clue's indicator(s).",
+      "type": "fodder",
+      "colour": "yellow",
+      "highlighting": [
+        [
+          0,
+          9
+        ],
+        [
+          54,
+          65
+        ]
+      ]
+    },
+    {
+      "text": "Our definition here is 'Rocky', and our answer will be another word for that.",
+      "type": "definition",
+      "colour": "blue",
+      "highlighting": [
+        [
+          66,
+          71
+        ]
+      ]
+    }
+  ],
+  "parDetails": {
+    "averagePar": 2,
+    "solveCount": 3199,
+    "anonSolverCount": 1937,
+    "medianSolveTimeSeconds": null,
+    "solveTimeP33Seconds": null,
+    "solveTimeP67Seconds": null,
+    "solveTimeBands": null
+  },
+  "hasBonus": false
+}
