@@ -1,0 +1,166 @@
+{
+  "puzzleId": "c5aecd63-dc6a-4a4f-8f7b-6b1caff83d4a",
+  "letterRevealOrder": [
+    2,
+    4,
+    0,
+    6,
+    1,
+    5,
+    3,
+    7
+  ],
+  "hint": null,
+  "clue": [
+    {
+      "text": "It",
+      "type": null
+    },
+    {
+      "text": "may",
+      "type": null
+    },
+    {
+      "text": "end",
+      "type": null
+    },
+    {
+      "text": "explosively!",
+      "type": null
+    }
+  ],
+  "answer": "DYNAMITE",
+  "puzzlePieces": {
+    "0": {
+      "answer": "D",
+      "isRevealed": false,
+      "input": ""
+    },
+    "1": {
+      "answer": "Y",
+      "isRevealed": false,
+      "input": ""
+    },
+    "2": {
+      "answer": "N",
+      "isRevealed": false,
+      "input": ""
+    },
+    "3": {
+      "answer": "A",
+      "isRevealed": false,
+      "input": ""
+    },
+    "4": {
+      "answer": "M",
+      "isRevealed": false,
+      "input": ""
+    },
+    "5": {
+      "answer": "I",
+      "isRevealed": false,
+      "input": ""
+    },
+    "6": {
+      "answer": "T",
+      "isRevealed": false,
+      "input": ""
+    },
+    "7": {
+      "answer": "E",
+      "isRevealed": false,
+      "input": ""
+    }
+  },
+  "config": [
+    8
+  ],
+  "par": 3,
+  "explainerVideo": "https://youtu.be/nwa-Xin2WvA",
+  "extraExplainerVideos": [
+    {
+      "videoUrl": "https://youtu.be/rzt2Pyc_dSo",
+      "thumbnail": "https://i.ytimg.com/vi/rzt2Pyc_dSo/maxresdefault.jpg",
+      "creator": null,
+      "title": null,
+      "quote": null,
+      "isVertical": false,
+      "verticalThumbnail": null
+    },
+    {
+      "videoUrl": "https://youtu.be/fFRDvVgN5rc",
+      "thumbnail": "https://i.ytimg.com/vi/fFRDvVgN5rc/maxresdefault.jpg",
+      "creator": null,
+      "title": null,
+      "quote": null,
+      "isVertical": false,
+      "verticalThumbnail": null
+    },
+    {
+      "videoUrl": "https://youtu.be/HXkMdefxCao",
+      "thumbnail": "https://i.ytimg.com/vi/HXkMdefxCao/maxresdefault.jpg",
+      "creator": null,
+      "title": null,
+      "quote": null,
+      "isVertical": false,
+      "verticalThumbnail": null
+    },
+    {
+      "videoUrl": "https://youtu.be/svXXe0n0YgQ",
+      "thumbnail": "https://i.ytimg.com/vi/svXXe0n0YgQ/maxresdefault.jpg",
+      "creator": null,
+      "title": null,
+      "quote": null,
+      "isVertical": false,
+      "verticalThumbnail": null
+    }
+  ],
+  "date": "2026-12-31",
+  "thumbnail": "https://i.ytimg.com/vi/nwa-Xin2WvA/maxresdefault.jpg",
+  "setterName": "Ramki Krishnan",
+  "hints": [
+    {
+      "text": "This clue's indicator is 'explosively', and it's an anagram indicator suggesting that the letters of some neighbouring words will be blown apart and rearranged into a new order.",
+      "type": "indicators",
+      "colour": "pink",
+      "highlighting": [
+        [
+          11,
+          22
+        ]
+      ]
+    },
+    {
+      "text": "This clue's fodder is 'It may end'. We'll use these letters to construct our answer, as guided by the clue's indicator(s).",
+      "type": "fodder",
+      "colour": "yellow",
+      "highlighting": [
+        [
+          0,
+          10
+        ]
+      ]
+    },
+    {
+      "text": "This clue is an &lit, meaning the whole clue serves as both the definition and the wordplay. Our answer will fit the description given by the whole clue.",
+      "type": "definition",
+      "colour": "blue",
+      "highlighting": [
+        [
+          0,
+          23
+        ]
+      ]
+    }
+  ],
+  "parDetails": {
+    "averagePar": 1,
+    "solveCount": 3529,
+    "anonSolverCount": 1983,
+    "medianSolveTimeSeconds": null,
+    "solveTimeP33Seconds": null,
+    "solveTimeP67Seconds": null,
+    "solveTimeBands": null
+  },
+  "hasBonus": true
+}
