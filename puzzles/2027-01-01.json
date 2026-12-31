@@ -1,0 +1,176 @@
+{
+  "puzzleId": "7263d6ae-2ff8-4eff-ae6a-eb7629fb0a1b",
+  "letterRevealOrder": [
+    4,
+    0,
+    6,
+    2,
+    7,
+    1,
+    5,
+    3
+  ],
+  "hint": null,
+  "clue": [
+    {
+      "text": "Shocking",
+      "type": null
+    },
+    {
+      "text": "swimmers",
+      "type": null
+    },
+    {
+      "text": "going",
+      "type": null
+    },
+    {
+      "text": "around",
+      "type": null
+    },
+    {
+      "text": "jetty,",
+      "type": null
+    },
+    {
+      "text": "more",
+      "type": null
+    },
+    {
+      "text": "likely",
+      "type": null
+    },
+    {
+      "text": "to",
+      "type": null
+    },
+    {
+      "text": "drift",
+      "type": null
+    },
+    {
+      "text": "off",
+      "type": null
+    }
+  ],
+  "answer": "SLEEPIER",
+  "puzzlePieces": {
+    "0": {
+      "answer": "S",
+      "isRevealed": false,
+      "input": ""
+    },
+    "1": {
+      "answer": "L",
+      "isRevealed": false,
+      "input": ""
+    },
+    "2": {
+      "answer": "E",
+      "isRevealed": false,
+      "input": ""
+    },
+    "3": {
+      "answer": "E",
+      "isRevealed": false,
+      "input": ""
+    },
+    "4": {
+      "answer": "P",
+      "isRevealed": false,
+      "input": ""
+    },
+    "5": {
+      "answer": "I",
+      "isRevealed": false,
+      "input": ""
+    },
+    "6": {
+      "answer": "E",
+      "isRevealed": false,
+      "input": ""
+    },
+    "7": {
+      "answer": "R",
+      "isRevealed": false,
+      "input": ""
+    }
+  },
+  "config": [
+    8
+  ],
+  "par": 3,
+  "explainerVideo": "https://youtu.be/iuUt9MBDXKg",
+  "extraExplainerVideos": [
+    {
+      "videoUrl": "https://youtu.be/x6z0d7-341E",
+      "thumbnail": "https://i.ytimg.com/vi/x6z0d7-341E/maxresdefault.jpg",
+      "creator": null,
+      "title": null,
+      "quote": null,
+      "isVertical": false,
+      "verticalThumbnail": null
+    },
+    {
+      "videoUrl": "https://youtu.be/LLUBT0uGc74",
+      "thumbnail": "https://i.ytimg.com/vi/LLUBT0uGc74/maxresdefault.jpg",
+      "creator": "Angas and Liam",
+      "title": "Angas and Liam wrap up the week",
+      "quote": null,
+      "isVertical": false,
+      "verticalThumbnail": null
+    }
+  ],
+  "date": "2027-01-01",
+  "thumbnail": "https://i.ytimg.com/vi/iuUt9MBDXKg/maxresdefault.jpg",
+  "setterName": "Liam Runnalls",
+  "hints": [
+    {
+      "text": "This clue's indicator is 'going around', and it's a reversal indicator telling us to reverse the order of the letters in some neighbouring fodder.",
+      "type": "indicators",
+      "colour": "pink",
+      "highlighting": [
+        [
+          18,
+          30
+        ]
+      ]
+    },
+    {
+      "text": "This clue's fodder is 'Shocking swimmers' and 'jetty'. We'll need to find substitutes for both of these to construct our answer, as guided by the clue's indicator(s).",
+      "type": "fodder",
+      "colour": "yellow",
+      "highlighting": [
+        [
+          0,
+          17
+        ],
+        [
+          31,
+          37
+        ]
+      ]
+    },
+    {
+      "text": "Our definition here is 'more likely to drift off', and our answer will be another word for that.",
+      "type": "definition",
+      "colour": "blue",
+      "highlighting": [
+        [
+          38,
+          62
+        ]
+      ]
+    }
+  ],
+  "parDetails": {
+    "averagePar": 4,
+    "solveCount": 2294,
+    "anonSolverCount": 1309,
+    "medianSolveTimeSeconds": null,
+    "solveTimeP33Seconds": null,
+    "solveTimeP67Seconds": null,
+    "solveTimeBands": null
+  },
+  "hasBonus": false
+}
