@@ -88,6 +88,15 @@
       "verticalThumbnail": null
     },
     {
+      "videoUrl": "https://youtu.be/o4HD7moFC9I",
+      "thumbnail": "https://i.ytimg.com/vi/o4HD7moFC9I/maxresdefault.jpg",
+      "creator": "Angas",
+      "title": "Bonus clues unpacked",
+      "quote": null,
+      "isVertical": false,
+      "verticalThumbnail": null
+    },
+    {
       "videoUrl": "https://youtu.be/fFRDvVgN5rc",
       "thumbnail": "https://i.ytimg.com/vi/fFRDvVgN5rc/maxresdefault.jpg",
       "creator": null,
@@ -155,8 +164,8 @@
   ],
   "parDetails": {
     "averagePar": 1,
-    "solveCount": 3529,
-    "anonSolverCount": 1983,
+    "solveCount": 21312,
+    "anonSolverCount": 14668,
     "medianSolveTimeSeconds": null,
     "solveTimeP33Seconds": null,
     "solveTimeP67Seconds": null,
