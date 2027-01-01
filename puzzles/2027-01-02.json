@@ -1,0 +1,136 @@
+{
+  "puzzleId": "59f86ed1-8544-4dea-8691-f0ef330b25fa",
+  "letterRevealOrder": [
+    0,
+    2,
+    3,
+    1
+  ],
+  "hint": null,
+  "clue": [
+    {
+      "text": "Better",
+      "type": null
+    },
+    {
+      "text": "not",
+      "type": null
+    },
+    {
+      "text": "tease",
+      "type": null
+    },
+    {
+      "text": "outspoken",
+      "type": null
+    },
+    {
+      "text": "influencer?",
+      "type": null
+    }
+  ],
+  "answer": "BEER",
+  "puzzlePieces": {
+    "0": {
+      "answer": "B",
+      "isRevealed": false,
+      "input": ""
+    },
+    "1": {
+      "answer": "E",
+      "isRevealed": false,
+      "input": ""
+    },
+    "2": {
+      "answer": "E",
+      "isRevealed": false,
+      "input": ""
+    },
+    "3": {
+      "answer": "R",
+      "isRevealed": false,
+      "input": ""
+    }
+  },
+  "config": [
+    4
+  ],
+  "par": 2,
+  "explainerVideo": "https://youtu.be/Qsn_0QCD1Es",
+  "extraExplainerVideos": [
+    {
+      "videoUrl": "https://youtu.be/lNRY2gGGA9U",
+      "thumbnail": "https://i.ytimg.com/vi/lNRY2gGGA9U/maxresdefault.jpg",
+      "creator": null,
+      "title": null,
+      "quote": null,
+      "isVertical": false,
+      "verticalThumbnail": null
+    },
+    {
+      "videoUrl": "https://youtu.be/5XoweJRlCGw",
+      "thumbnail": "https://i.ytimg.com/vi/5XoweJRlCGw/maxresdefault.jpg",
+      "creator": "Angas",
+      "title": "Bonus clue wrap-up",
+      "quote": null,
+      "isVertical": false,
+      "verticalThumbnail": null
+    }
+  ],
+  "date": "2027-01-02",
+  "thumbnail": "https://i.ytimg.com/vi/Qsn_0QCD1Es/maxresdefault.jpg",
+  "setterName": "Liam and LCameron",
+  "hints": [
+    {
+      "text": "This clue's indicators are 'not' and 'outspoken'. One is a homophone indicator guiding us to listen to a neighbouring word as if spoken aloud. The other is a deletion indicator telling us to remove certain letters from neighbouring fodder.",
+      "type": "indicators",
+      "colour": "pink",
+      "highlighting": [
+        [
+          7,
+          10
+        ],
+        [
+          17,
+          26
+        ]
+      ]
+    },
+    {
+      "text": "This clue's fodder is 'Better' and 'tease'. We'll need to find a substitute for one of these and use it with the letters of the other to construct our answer, as guided by the clue's indicator(s).",
+      "type": "fodder",
+      "colour": "yellow",
+      "highlighting": [
+        [
+          0,
+          6
+        ],
+        [
+          11,
+          16
+        ]
+      ]
+    },
+    {
+      "text": "Our definition here is 'influencer?', and our answer will fit this description, with the question mark suggesting a playful reading.",
+      "type": "definition",
+      "colour": "blue",
+      "highlighting": [
+        [
+          27,
+          38
+        ]
+      ]
+    }
+  ],
+  "parDetails": {
+    "averagePar": 2,
+    "solveCount": 2995,
+    "anonSolverCount": 1799,
+    "medianSolveTimeSeconds": null,
+    "solveTimeP33Seconds": null,
+    "solveTimeP67Seconds": null,
+    "solveTimeBands": null
+  },
+  "hasBonus": true
+}
