@@ -1,0 +1,173 @@
+{
+  "puzzleId": "e67e9f35-0dd7-4ed9-90c6-eda46e81fefc",
+  "letterRevealOrder": [
+    0,
+    2,
+    6,
+    4,
+    8,
+    3,
+    7,
+    1,
+    5
+  ],
+  "hint": null,
+  "clue": [
+    {
+      "text": "Princess’s",
+      "type": null
+    },
+    {
+      "text": "nudist",
+      "type": null
+    },
+    {
+      "text": "gathering",
+      "type": null
+    },
+    {
+      "text": "stays",
+      "type": null
+    },
+    {
+      "text": "within",
+      "type": null
+    },
+    {
+      "text": "walls",
+      "type": null
+    },
+    {
+      "text": "of",
+      "type": null
+    },
+    {
+      "text": "castle",
+      "type": null
+    }
+  ],
+  "answer": "CATHERINE",
+  "puzzlePieces": {
+    "0": {
+      "answer": "C",
+      "isRevealed": false,
+      "input": ""
+    },
+    "1": {
+      "answer": "A",
+      "isRevealed": false,
+      "input": ""
+    },
+    "2": {
+      "answer": "T",
+      "isRevealed": false,
+      "input": ""
+    },
+    "3": {
+      "answer": "H",
+      "isRevealed": false,
+      "input": ""
+    },
+    "4": {
+      "answer": "E",
+      "isRevealed": false,
+      "input": ""
+    },
+    "5": {
+      "answer": "R",
+      "isRevealed": false,
+      "input": ""
+    },
+    "6": {
+      "answer": "I",
+      "isRevealed": false,
+      "input": ""
+    },
+    "7": {
+      "answer": "N",
+      "isRevealed": false,
+      "input": ""
+    },
+    "8": {
+      "answer": "E",
+      "isRevealed": false,
+      "input": ""
+    }
+  },
+  "config": [
+    9
+  ],
+  "par": 3,
+  "explainerVideo": "https://youtu.be/sLISlEXj-2M",
+  "extraExplainerVideos": [
+    {
+      "videoUrl": "https://youtu.be/w8ia_QeY77U",
+      "thumbnail": "https://i.ytimg.com/vi/w8ia_QeY77U/maxresdefault.jpg",
+      "creator": null,
+      "title": null,
+      "quote": null,
+      "isVertical": false,
+      "verticalThumbnail": null
+    }
+  ],
+  "date": "2027-01-03",
+  "thumbnail": "https://i.ytimg.com/vi/sLISlEXj-2M/maxresdefault.jpg",
+  "setterName": "Liam Runnalls",
+  "hints": [
+    {
+      "text": "This clue's indicators are 'nudist', 'stays within', and 'walls of'. One is a deletion indicator telling us to strip away the outer letters of some neighbouring fodder. Another is a containing indicator telling us that some fodder will take other fodder inside it. The third is a selection indicator naming the positions of important letters in a neighbouring word.",
+      "type": "indicators",
+      "colour": "pink",
+      "highlighting": [
+        [
+          11,
+          17
+        ],
+        [
+          28,
+          40
+        ],
+        [
+          41,
+          49
+        ]
+      ]
+    },
+    {
+      "text": "This clue's fodder is 'gathering' and 'castle'. We'll use these letters (or some of them) to construct our answer, as guided by the clue's indicator(s).",
+      "type": "fodder",
+      "colour": "yellow",
+      "highlighting": [
+        [
+          18,
+          27
+        ],
+        [
+          50,
+          56
+        ]
+      ]
+    },
+    {
+      "text": "Our definition here is 'Princess', and our answer will fit this description.",
+      "type": "definition",
+      "colour": "blue",
+      "highlighting": [
+        [
+          0,
+          8
+        ]
+      ]
+    }
+  ],
+  "parDetails": {
+    "averagePar": 1,
+    "solveCount": 2029,
+    "anonSolverCount": 862,
+    "medianSolveTimeSeconds": null,
+    "solveTimeP33Seconds": null,
+    "solveTimeP67Seconds": null,
+    "solveTimeBands": null
+  },
+  "hasBonus": false
+}
